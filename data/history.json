@@ -1,0 +1,1119 @@
+{
+  "_about": "Records of how the town acquired, defined, or gave up its rights at each site (layouts, acceptances, deeds, gifts, purchases, takings, exchanges, releases, boundary changes), keyed by site id from sites.json. Maintenance, naming, parking and recommendation records were removed 2026-11-11. Records cite either \"pages\" (scan or printed page numbers; images live at {source.pagesDir}/p{page}.jpg) a web \"url\", or \"images\" (list of {file, label}; files live in {source.pagesDir}). \"siteMatch\" records whether the link between the old record and the modern site is verified or assumed. Full citations: sources/*/FINDINGS.md",
+  "sources": {
+    "etheridge-1893": {
+      "title": "Copy of the Old Records of the Town of Duxbury, Mass., from 1642 to 1770",
+      "detail": "Transcribed 1892 by George Etheridge; printed Plymouth: Avery & Doten, 1893. Secondary source (transcription of the original manuscript books).",
+      "url": "https://archive.org/details/copyofoldrecordsd00duxb",
+      "pagesDir": "sources/duxbury-town-records-1642-1770/pages"
+    },
+    "tlsc-1975": {
+      "title": "Report of the Duxbury Town Landing Study Committee, 1975",
+      "detail": "Typescript report to the Selectmen by Donald F. Corcoran, Robert Cooper and Robert S. Ramsay, appointed under Article 65 of the 1974 annual town meeting. It includes typed transcriptions of town report excerpts from 1894 to 1972. Those transcriptions are a secondary source, so check each one against the original Town Report. The page links go to pages of the scanned copy (scan page numbers, not the report's typed page numbers).",
+      "pagesDir": "sources/town-landing-report-1975/pages",
+      "pageLabel": "scan p."
+    },
+    "ar-1890": {
+      "title": "Annual Reports of the Town of Duxbury, 1890–1899 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1890duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1890-1899",
+      "pageLabel": "scan"
+    },
+    "ar-1901": {
+      "title": "Annual Reports of the Town of Duxbury, 1901–1910 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1901duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1901-1910",
+      "pageLabel": "scan"
+    },
+    "ar-1920": {
+      "title": "Annual Reports of the Town of Duxbury, 1920–1925 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1920duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1920-1925",
+      "pageLabel": "scan"
+    },
+    "ar-1926": {
+      "title": "Annual Reports of the Town of Duxbury, 1926–1930 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1926duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1926-1930",
+      "pageLabel": "scan"
+    },
+    "ar-1941": {
+      "title": "Annual Reports of the Town of Duxbury, 1941–1945 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1941duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1941-1945",
+      "pageLabel": "scan"
+    },
+    "ar-1951": {
+      "title": "Annual Reports of the Town of Duxbury, 1951–1955 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1951duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1951-1955",
+      "pageLabel": "scan"
+    },
+    "ar-1956": {
+      "title": "Annual Reports of the Town of Duxbury, 1956–1960 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1956duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1956-1960",
+      "pageLabel": "scan"
+    },
+    "ar-1971": {
+      "title": "Annual Reports of the Town of Duxbury, 1971–1975 (bound volume)",
+      "detail": "Printed annual town reports: Selectmen's and Town Clerk's reports and the votes of each town meeting. Primary printed source for town votes. Scanned copy on Internet Archive. Page links go to images of single scan pages; the \"scan\" number is the Internet Archive page index (n), and the printed page is given in the citation.",
+      "url": "https://archive.org/details/annualreportfort1971duxb",
+      "pagesDir": "sources/duxbury-annual-reports/pages/1971-1975",
+      "pageLabel": "scan"
+    },
+    "registry-2026": {
+      "title": "Plymouth County Registry of Deeds, record books and plans photographed 2026-12-10",
+      "detail": "Photographs of the recorded deeds and plans, taken at the Registry for this project. Primary source. Transcribed from the handwriting; [?] marks an uncertain reading.",
+      "pagesDir": "sources/plymouth-registry/visit-2026-12-10/pages"
+    }
+  },
+  "records": {
+    "10": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1902-03-03",
+        "title": "Town votes to build the highway laid out by the County Commissioners to include Mattakeesett Court; land damage paid to John A. Irwin",
+        "quote": "Voted—That the Town proceed to build the highway laid out by the County Commissioners, and ordered built, to include Mattakeesett Court, as soon as practical",
+        "by": "Annual town meeting March 3, 1902, Town Report p. 38 ($500 appropriated). The Mattakeesett Court account in the next report (p. 17) pays \"John A. Irwin, land damage, $34 20\". The County Commissioners' layout itself is not yet found Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          263,
+          242
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1908–1910",
+        "title": "Town buys John A. Irwin's \"upland and shore\" at Mattakeesett Court for $400",
+        "quote": "TOWN LANDING AT MATTAKEESETT COURT. Paid- John A. Irwin, upland and shore, $400 00",
+        "by": "Committee on Town Landings 1908, Town Report p. 44 (\"Mr. Irwin offers to sell the town all his salt meadow for $400.00\"); the 1910 appropriation list includes \"For deep water town landing on land of John A. Irwin\"; payment in the 1910 accounts, Town Report p. 14. Deed book and page not given",
+        "source": "ar-1901",
+        "pages": [
+          1029,
+          1285
+        ]
+      },
+      {
+        "date": "1916–1917",
+        "title": "Land exchange with Wallace C. Flagg gives the town 100 more feet of frontage; deeds passed by 1917",
+        "quote": "agreement has been made with Mr. Wallace C. Flagg for an exchange of land on Mattakeeset Court giving the Town one hundred (100) feet more frontage on the Court.",
+        "by": "Selectmen's Reports 1916 and 1917 p. 5; Town Meeting March 11, 1916 p. 88 ($400 appropriated). Deed book and page not given",
+        "source": "tlsc-1975",
+        "pages": [
+          24,
+          43,
+          44
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1902-04",
+        "title": "Bradford plan lists Mattakeesett Court as a landing laid out by the County Commissioners in 1899",
+        "quote": "Mattakeesett Court by County Comns. 1899",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Listed only, not drawn. The plan says these later landings are marked with stone bounds, accepted by the Town, and described in papers filed with the Town Clerk",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "11": [
+      {
+        "date": "1908",
+        "title": "Public bathing at Winsor Street is challenged; the Selectmen take first steps to establish a town landing there",
+        "quote": "it is exemplified in the case of Winsor street, where the right of public bathing has been brought into question. Acting on a petition, the Board of Selectmen has already taken preliminary steps toward establishing a \"Town Landing\" at this point.",
+        "by": "Report of Committee on Town Landings (Alfred E. Green, Chairman), Town Report for 1908, pp. 43–44. No layout or acceptance vote has been found yet Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          1028,
+          1029
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1902-04",
+        "title": "Bradford plan lists Winsor Lane as a landing laid out by the Selectmen in 1891",
+        "quote": "Winsor Lane by selectmen 1891",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Listed only, not drawn. That \"Winsor Lane\" is today's Winsor Street is assumed. The plan says these later landings are marked with stone bounds, accepted by the Town, and described in papers filed with the Town Clerk",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ],
+    "12": [
+      {
+        "date": "1898–1901",
+        "title": "Town accepts Water Street and its extension to the shore; Charles C. Clapp gives the land",
+        "quote": "This recommendation is made with the approval of Mr. Charles C. Clapp, who kindly gives the land for the purpose, simply asking in return that a sidewalk be constructed",
+        "by": "Highway from Washington Street near the house of James K. Burgess \"thence to the shore\" accepted March 7, 1898, Town Report p. 42, \"providing there is no land damage\"; Report on Town Landings, Town Report for 1899, p. 36 (Clapp gives the land); extension accepted 1901. Town Clerk Plan Book 2 p. 113 Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1890",
+        "pages": [
+          793,
+          871
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1908-11-03",
+        "title": "Town accepts the town landing laid out by the Selectmen at the end of Water Street",
+        "quote": "Voted, to accept the town landing as laid out by the Selectmen at the end of Water street.",
+        "by": "Special town meeting November 3, 1908, Town Report p. 55. Not in the 1975 report",
+        "source": "ar-1901",
+        "pages": [
+          1040
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Bradford plan lists Water Street as a landing laid out by the Selectmen in 1900",
+        "quote": "Water Street by selectmen 1900",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Listed only, not drawn. The plan says these later landings are marked with stone bounds, accepted by the Town, and described in papers filed with the Town Clerk",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "13": [
+      {
+        "date": "1907-03-04",
+        "title": "Town accepts Josselyn Avenue as a highway over land of John E. Josselyn",
+        "quote": "Voted To accept Highway as laid out by the Selectmen February 11, 1907, commencing at South Station Street and running Easterly over land of John E. Josselyn",
+        "by": "Annual town meeting March 4, 1907, Town Report p. 52 (layout by the Selectmen Feb 11, 1907, \"to easterly corner of land of Mrs. Hawkins\"). The 1975 report lists \"Josselyn Avenue\" as a town landing",
+        "source": "ar-1901",
+        "pages": [
+          891
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1902-04",
+        "title": "Bradford plan lists Josselyn Avenue as a landing laid out by the Selectmen in 1897",
+        "quote": "Josselyn Avenue by selectmen 1897",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Listed only, not drawn. This is ten years before the 1907 highway vote. The plan says these later landings are marked with stone bounds, accepted by the Town, and described in papers filed with the Town Clerk",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "14": [
+      {
+        "date": "1904",
+        "title": "Town accepts a change in the layout of the way from Washington Street through land of the Sisters of St. Margaret",
+        "quote": "Voted, To accept the change made in the layout of the way From Washington Street through land now owned by the Sisters Saint Margaret and formerly Baldwin",
+        "by": "Town Report for the year ending Jan 1, 1904, p. 58. That this is the way to the Harden Hill landing is assumed: the 1941 vote naming \"Hardin Hill Road\" (Art. 32, Town Report p. 136) describes it as the street \"on the Southerly side of Washington Street beginning at the West Boundary of land of St. Margaret's and following to the Town Landing\". Plan: Town of Duxbury Plan Book 1 p. 17",
+        "source": "tlsc-1975",
+        "pages": [
+          59
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ],
+    "15": [
+      {
+        "date": "1895-03-04",
+        "title": "Town accepts \"the road and landing near Allen's Wharf\" as laid out by the Selectmen",
+        "quote": "Voted to accept the road and landing near Allen's Wharf, so-called, as laid out by the Selectmen.",
+        "by": "Annual town meeting March 4, 1895, Art. 10, Town Report p. 49. The 1975 report dates this 1896 (the report year) and identifies it as Howland's Lane. Plan: Town of Duxbury Plan Book 1 p. 16. NOTE: NSRWA says the town bought the land in 1894; not reconciled",
+        "source": "ar-1890",
+        "pages": [
+          502
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1954",
+        "title": "Vote to take or buy three parcels beside \"Town Landing Road\" at Howland's fails (two-thirds needed); the article gives the landing's side lines by bearing",
+        "quote": "thence turning and running N. 30° 40' E. by said Northwesterly line of Town Landing Road, protracted Southwesterly into Kingston Bay and by the Northwesterly line of Town Landing Road, 381.60 feet to the cement bound at the point of beginning.",
+        "by": "Annual town meeting 1954, Art. 22, Town Report pp. 102–104: \"Voted Down. (Yes 262, No 162 — two-thirds vote necessary)\". Parcels from Land Court Plans 10966A (1925) and 15679A (1934). The same article came back about 1965 and its outcome is not yet checked. No land changed hands under this vote",
+        "source": "ar-1951",
+        "pages": [
+          919,
+          921
+        ]
+      }
+    ],
+    "16": [
+      {
+        "date": "1906",
+        "title": "Committee recommends a landing through the Foote and Crosby property on the east side of Border Street",
+        "quote": "recommend that a public town landing be established through property owned by the Foote's and the Crosby's",
+        "by": "Report on Town Landings, Town Report 1906 p. 39 (A. E. Green, C. F. Allen, J. H. Glover). The 1975 committee files this under Landing Road",
+        "source": "tlsc-1975",
+        "pages": [
+          23,
+          60
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1909-03-08",
+        "title": "Town votes to lay out a landing \"through the property of Mrs. Foote\" and appropriates $500",
+        "quote": "Voted That the Selectmen lay out a Town Landing at \"Hicks Point\" so-called, and another through the property of Mrs. Foote.",
+        "by": "Annual town meeting March 8, 1909, Town Report p. 64 ($500 appropriated) Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          1191
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1909-09-02",
+        "title": "Town accepts the town landing and the way to it, laid out by the Selectmen over land of E. A. D. Foote",
+        "quote": "Voted, unanimously, to accept the Town Landing and way leading to same as laid out by the Selectmen over land of E. A. D. Foote.",
+        "by": "Special town meeting September 2, 1909, Town Report p. 65. Town of Duxbury Plan Book 2 p. 148 is dated 9/12/09. Not in the 1975 report",
+        "source": "ar-1901",
+        "pages": [
+          1192
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1924-03-01",
+        "title": "Selectmen authorized to relocate Landing Road to the satisfaction of Timothy Coughlin",
+        "quote": "Voted, to give the Selectmen authority to relocate the Landing Road to the satisfaction of Mr. Timothy Coughlin and the Selectmen.",
+        "by": "Annual town meeting March 1, 1924. Whether the relocation was made, and its plan, are not yet found",
+        "source": "ar-1920",
+        "pages": [
+          631
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1957-03-09",
+        "title": "Town takes Foote Shore Lots U and T (Block P) by eminent domain to enlarge the beach at the south end of Landing Road",
+        "quote": "Under Article 42, it was voted that the Selectmen be authorized to take all necessary steps to take by Eminent Domain, Foote Shore Lots U and T shown on Block P of the Duxbury Assessors' Map, for the purpose of enlarging the beach area at the Southerly end of Landing Road. (Vote: 233 Yes; 0 No).",
+        "by": "Annual town meeting March 9, 1957, Art. 42, Town Report pp. 118–119. Background (Selectmen's report, 1956, p. 15): a gift of land at the foot of Landing Road had been accepted, but an abutter later acquired title through an heir of a previous owner. The order of taking is not yet found at the Registry",
+        "source": "ar-1956",
+        "pages": [
+          443,
+          444
+        ]
+      }
+    ],
+    "17": [
+      {
+        "date": "1906",
+        "title": "Committee recommends a landing through land of Harrison Loring, \"known as Hick's Point\"",
+        "quote": "another through land owned by Mr. Harrison Loring, known as Hick's Point, both being on the easterly side of Border street",
+        "by": "Report on Town Landings, Town Report 1906 p. 39 (A. E. Green, C. F. Allen, J. H. Glover)",
+        "source": "tlsc-1975",
+        "pages": [
+          20,
+          60
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1909-03-08",
+        "title": "Town votes that the Selectmen lay out a landing at Hicks Point and appropriates $500",
+        "quote": "Voted That the Selectmen lay out a Town Landing at \"Hicks Point\" so-called, and another through the property of Mrs. Foote.",
+        "by": "Annual town meeting March 8, 1909, Town Report p. 64 ($500 appropriated). The 1908 Committee report notes the Legislature, at Duxbury's initiative, authorized towns to lay out highways to low water mark Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          1191,
+          1028
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1909-09-02",
+        "title": "Town accepts the town landing and the way to it, laid out by the Selectmen over land of Joshua B. Weston, David H. Chandler and The Loring Company",
+        "quote": "Voted, unanimously, to accept the Town Landing and way leading to same as laid out by the Selectmen, over land of Joshua B. Weston, David H. Chandler and The Loring Company.",
+        "by": "Special town meeting September 2, 1909, Town Report p. 65. Same meeting accepted the Foote landing (16 Landing Road), so this one is taken to be Hicks Point; assumed from the March 1909 vote. Not in the 1975 report",
+        "source": "ar-1901",
+        "pages": [
+          1192
+        ]
+      }
+    ],
+    "01": [
+      {
+        "date": "1897–1898",
+        "title": "Town accepts the highway from Cut Island to the Hummock at Duxbury Beach and appropriates $500 to build it",
+        "quote": "Voted To accept the Highway from the South End of Cut Island to the North end of Hummock as laid out by the Selectmen",
+        "by": "Town Reports 1897 p. 45 (Art. 9) and 1898 p. 52, under the petition of B. S. Bryant and others. The 1975 committee files this under Ford's Stand; no layout of the landing itself is cited",
+        "source": "tlsc-1975",
+        "pages": [
+          17,
+          39,
+          40
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ],
+    "02": [
+      {
+        "date": "1839-04-25",
+        "title": "Deed: George Loring to the Town of Duxbury, all his land in and around the Old Cove (Plymouth Deeds Book 194, pp. 168–169)",
+        "quote": "do hereby give, grant, sell & convey unto the said town of Duxbury all the Land I own in and around the Old Cove within the following bounds",
+        "by": "Given in exchange for the town giving up its right to the Old Cove Road through Loring's land. The bounds run to the channel of Duck Hill River and along \"the line of the Cove Landing as run out by the town in 1834\". Received for record May 23, 1839. The town gave this land back in 1843 (next record)",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "deed-bk194-p168-169-loring-to-town-1839-1.jpg",
+            "label": "Bk 194 p. 168"
+          },
+          {
+            "file": "deed-bk194-p168-169-loring-to-town-1839-2.jpg",
+            "label": "Bk 194 p. 169"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1843-12-30",
+        "title": "Deed: Town of Duxbury to George Loring, giving back the land he conveyed in 1839; the town keeps its earlier right to use the cove as a landing (Plymouth Deeds Book 215, p. 28)",
+        "quote": "the said Loring does hereby agree with the said Town that they retain the right, which they originally had before the giving of the above described deed, of the use of said Cove as a landing.",
+        "by": "Signed by the Selectmen under a town vote of Nov 13, 1843, in consideration of Loring opening the Old Cove road \"free from Gates and bars\". The 1899 Report on Town Landings (p. 39) says this deed states \"that the present landing place shall be forever reserved to the town\"; those words are not in the deed. The signatures and recording note are on the next page, not yet seen",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "deed-bk215-p28-town-to-loring-1843-1.jpg",
+            "label": "Bk 215 p. 28"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1898-03-07",
+        "title": "Town accepts the highway from the end of Cove Street to the top of Abram's Hill (the \"new town road\" that the 1899 report says borders the Old Cove landing)",
+        "quote": "Voted, To accept the highway as laid out by the Selectmen, commencing at the end of Cove street, thence to top of \"Abram's Hill,\" so called.",
+        "by": "Annual town meeting March 7, 1898, Town Report p. 42",
+        "source": "ar-1890",
+        "pages": [
+          793
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 5; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "At Old Cove, bordering on land now belonging to Samuel Weston and others, by new town road leading to Abrams Hill and on right of way extending around the foot of said hill by Duck Hill river.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). The report also says this landing is dated 1834 on the town books and is \"the most valuable one that the town possesses\"",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "date": "1924-03-01",
+        "title": "Town votes to exchange land at the Old Cove landing with Helen Ripley Clapp and Clara Ripley Evans",
+        "quote": "Voted, to exchange a piece of land at Town Landing at Old Cove, so-called, for a piece adjoining said Town Landing, now belonging to Mrs. Helen Ripley Clapp and Mrs. Clara Ripley Evans.",
+        "by": "Annual town meeting March 1, 1924, Town Report p. 72 (tabled March 17, 1923 as Art. 35). Exchange deed not yet found Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1920",
+        "pages": [
+          633
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"By Old Cove\"",
+        "quote": "Re-established Nov. 7, 1898 from the Town record of laying-out Dec. 23 [?], 1834.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Shows stone bounds, with both side lines running \"to the channel\" of Duck Hill River",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "03": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 4; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "At foot of lane through land now belonging to E. F. Adams, near what was formerly Drew's salt works, at Duck Hill river.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). Dated 1834 on the town books",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "date": "1905-03-06",
+        "title": "Mrs. Ellen F. Adams allowed to move the way to the landing to the east side of her property",
+        "quote": "Voted, To grant Mrs. Ellen F. Adams the right to change the way through her property to the landing, to run on the easterly side of her property, to be built to the satisfaction and acceptance of the Selectmen.",
+        "by": "Annual town meeting March 6, 1905, Town Report p. 68. The 1975 report dates this 1904 (the warrant year). That \"the landing\" is No. 4 is assumed from the 1899 report, which places No. 4 through land of E. F. Adams",
+        "source": "ar-1901",
+        "pages": [
+          619
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"By Drew's Salt Works\"",
+        "quote": "Re-established Nov. 7, 1898 from the Town Record of laying-out Dec. 23, 1834.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. The side lines run to the low water line of Duck Hill River",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "04": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 3; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "At foot of lane through land formerly belonging to Simeon Soule, by Duck Hill river.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). Dated 1803 and 1834 on the town books (\"a very old town landing\")",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"By Simeon Soule's\"",
+        "quote": "Re-established July 28 [?], 1898 from the Town record of laying-out Dec. 23, 1834 and in 1803.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Shows stone bounds, with side lines running \"to the channel\" of Duck Hill River",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "05": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 2; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "At foot of lane by land formerly belonging to Reuben and Clark Peterson, by Duck Hill river.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). Dated 1834 on the town books",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"By Clark Peterson's\"",
+        "quote": "Re-established July 28 [?], 1898 from the Town record of laying-out Dec. 23, 1834.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Shows the lane from Powder Point Avenue, with side lines running \"to the channel\" of Duck Hill River",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "06": [
+      {
+        "date": "1767–1768",
+        "title": "Selectmen to lay out the way into Powder Point; gate allowed only if a good cart way is kept open",
+        "quote": "provided the said Alden gives or allows a good cart way through his way as is usual, into Powder Point",
+        "by": "Town Meetings 1767 and March 14, 1768",
+        "source": "etheridge-1893",
+        "pages": [
+          338,
+          339
+        ],
+        "original": "Record No. 5, p. 101",
+        "siteMatch": "assumed"
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 1; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "No. I is of recent origin, having been laid out by the County Commissioners in January, 1870. One of the marks being a stone bound that is still standing, the lines were easily defined.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). The same meeting voted \"That the town landing at Point End be recorded as a 'Highway to the sea,' to conform to the lay out of the County Commissioners\"",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1900–1902",
+        "title": "Quitclaim exchange with F. B. Knapp at Point End along the County Commissioners' line: voted 1900, reversed 1902",
+        "quote": "Voted—That the Selectmen be instructed not to give F. B. Knapp a quit claim deed for any land that is left between the road to be built at Point End and the County Commissioners line over the Cliff for a similar deed from him of the land to be used as a road.",
+        "by": "Annual town meeting March 5, 1900 (vote to exchange quitclaim deeds); reconsidered and reversed at the annual town meeting March 3, 1902, Town Report p. 38. Same meeting accepted \"Upland Road\" and \"Bayside Road\" at Point End Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          15,
+          263
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"At Powder Point End\", one area on both sides of the bridge",
+        "quote": "Re-established Nov. 26 [?], 1898, from the County Commissioners laying-out January 4, 1870.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. The plan shows a single landing; that this modern site falls inside it is assumed from the sketch, not measured",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ],
+    "07": [
+      {
+        "date": "1767–1768",
+        "title": "Selectmen to lay out the way into Powder Point; gate allowed only if a good cart way is kept open",
+        "quote": "provided the said Alden gives or allows a good cart way through his way as is usual, into Powder Point",
+        "by": "Town Meetings 1767 and March 14, 1768",
+        "source": "etheridge-1893",
+        "pages": [
+          338,
+          339
+        ],
+        "original": "Record No. 5, p. 101",
+        "siteMatch": "assumed"
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists this as landing No. 1; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "No. I is of recent origin, having been laid out by the County Commissioners in January, 1870. One of the marks being a stone bound that is still standing, the lines were easily defined.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). The same meeting voted \"That the town landing at Point End be recorded as a 'Highway to the sea,' to conform to the lay out of the County Commissioners\"",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          876
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1900–1902",
+        "title": "Quitclaim exchange with F. B. Knapp at Point End along the County Commissioners' line: voted 1900, reversed 1902",
+        "quote": "Voted—That the Selectmen be instructed not to give F. B. Knapp a quit claim deed for any land that is left between the road to be built at Point End and the County Commissioners line over the Cliff for a similar deed from him of the land to be used as a road.",
+        "by": "Annual town meeting March 5, 1900 (vote to exchange quitclaim deeds); reconsidered and reversed at the annual town meeting March 3, 1902, Town Report p. 38. Same meeting accepted \"Upland Road\" and \"Bayside Road\" at Point End Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          15,
+          263
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"At Powder Point End\", one area on both sides of the bridge",
+        "quote": "Re-established Nov. 26 [?], 1898, from the County Commissioners laying-out January 4, 1870.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. The plan shows a single landing; that this modern site falls inside it is assumed from the sketch, not measured",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ],
+    "09": [
+      {
+        "date": "1899–1900",
+        "title": "The town owns part of the wharf at Blue River Bridge; J. H. Killian offers to transfer the rest, to revert if the town ever gives up the wharf",
+        "quote": "the present owner of the other part, Mr. J. H. Killian, generously offers to transfer his part to the town provisionally upon the wharf being put and maintained in good repair, and further providing, that should the town ever surrender its rights to the wharf, that the property revert to him or his heirs.",
+        "by": "Report on Town Landings (A. E. Green, Laurence Bradford, Hamilton Wadsworth), Town Report for 1899, pp. 35–36; warrant Art. 11, 1900. The recorded Bradford plan (1902) says Killian deeded his half as a gift",
+        "source": "ar-1890",
+        "pages": [
+          870,
+          871
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1916-03-11",
+        "title": "Selectmen authorized to move the south line of the town land at Blue Fish River two feet north",
+        "quote": "Voted to authorize the Selectmen to rectify the southerly line of the town land between Blue Fish River and Riverview Avenue, moving the boundary stones two feet northerly.",
+        "by": "Town Meeting March 11, 1916, Town Report 1916 p. 90",
+        "source": "tlsc-1975",
+        "pages": [
+          14,
+          43
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the wharf \"By Old Mill Dam\": the town holds it by deeds from Ford, Gifford and others, and by gift from James H. Killian",
+        "quote": "This part from Mr. Killian is the Easterly half and was a gift from him.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. The plan cites the Ford and Gifford deeds (about April 1883 [?]) and the Killian deed (May 190[?]) as recorded at Plymouth, but their book and page numbers are too blurred to read. The deeds themselves are not yet seen",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-01": [
+      {
+        "date": "1944-03-04",
+        "title": "Town Meeting accepts Eben H. Ellison's deed of the upland and beach, to low water mark, restricted to Duxbury residents and their guests",
+        "quote": "Said premises are conveyed subject to the restriction that they shall be used only for recreational purposes and be restricted to the use of the residents of Duxbury and their guests; and to the further restriction that no pier shall be erected on said premises.",
+        "by": "Annual town meeting March 4, 1944, Art. 24, Town Report pp. 108–109. The deed conveys \"all right, title and interest\" in Somerville Avenue and the 16-foot lane on the I. L. Rich plan, Registry Plan Book 1 p. 9. Deed book and page not yet found Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1941",
+        "pages": [
+          887,
+          888
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-02": [
+      {
+        "date": "1907-03-04",
+        "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
+        "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
+        "by": "Annual town meeting March 4, 1907, Town Report p. 53. $500 was voted April 17, 1907 for \"the roads on the Porter Shore property accepted by the town at the last annual town meeting\" Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          892
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1920",
+        "title": "Proposed re-layout of the Porter Shore roads; the original plans are Registry Plan Book 1 p. 227 (1901) and Plan Book 2 p. 290 (1903)",
+        "quote": "This plan shows Puritan Road and the four parallel roads from it to the shore, Elder Brewster, Samoset, Sagamore and Massasoit.",
+        "by": "Town Report for 1920, \"Proposed Re-Layout of Porter Shore Roads\"",
+        "source": "tlsc-1975",
+        "pages": [
+          64
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Elder Brewster Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-03": [
+      {
+        "date": "1907-03-04",
+        "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
+        "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
+        "by": "Annual town meeting March 4, 1907, Town Report p. 53. $500 was voted April 17, 1907 for \"the roads on the Porter Shore property accepted by the town at the last annual town meeting\" Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          892
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1920",
+        "title": "Proposed re-layout of the Porter Shore roads; the original plans are Registry Plan Book 1 p. 227 (1901) and Plan Book 2 p. 290 (1903)",
+        "quote": "This plan shows Puritan Road and the four parallel roads from it to the shore, Elder Brewster, Samoset, Sagamore and Massasoit.",
+        "by": "Town Report for 1920, \"Proposed Re-Layout of Porter Shore Roads\"",
+        "source": "tlsc-1975",
+        "pages": [
+          64
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1941-03-01",
+        "title": "Town instructs the Selectmen to lay out part of Samoset Road as a public highway",
+        "quote": "Voted that the Town instruct the Selectmen to lay out as a public highway that part of Samoset Road",
+        "by": "Annual town meeting March 1, 1941, Art. 36, Town Report p. 136. Plan: \"A part of the Old Standish and Elder Brewster Farms\", Registry Plan Book 2 p. 290. Registry Plan Book 11 p. 561 (Samoset Rd Taking, Feb 5 1942) is probably the resulting layout Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1941",
+        "pages": [
+          143
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Samoset Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-04": [
+      {
+        "date": "1907-03-04",
+        "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
+        "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
+        "by": "Annual town meeting March 4, 1907, Town Report p. 53. $500 was voted April 17, 1907 for \"the roads on the Porter Shore property accepted by the town at the last annual town meeting\" Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          892
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1920",
+        "title": "Proposed re-layout of the Porter Shore roads; the original plans are Registry Plan Book 1 p. 227 (1901) and Plan Book 2 p. 290 (1903)",
+        "quote": "This plan shows Puritan Road and the four parallel roads from it to the shore, Elder Brewster, Samoset, Sagamore and Massasoit.",
+        "by": "Town Report for 1920, \"Proposed Re-Layout of Porter Shore Roads\"",
+        "source": "tlsc-1975",
+        "pages": [
+          64
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Sagamore Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-05": [
+      {
+        "date": "1907-03-04",
+        "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
+        "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
+        "by": "Annual town meeting March 4, 1907, Town Report p. 53. $500 was voted April 17, 1907 for \"the roads on the Porter Shore property accepted by the town at the last annual town meeting\" Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          892
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1920",
+        "title": "Proposed re-layout of the Porter Shore roads; the original plans are Registry Plan Book 1 p. 227 (1901) and Plan Book 2 p. 290 (1903)",
+        "quote": "This plan shows Puritan Road and the four parallel roads from it to the shore, Elder Brewster, Samoset, Sagamore and Massasoit.",
+        "by": "Town Report for 1920, \"Proposed Re-Layout of Porter Shore Roads\"",
+        "source": "tlsc-1975",
+        "pages": [
+          64
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1920-03-13",
+        "title": "Selectmen instructed to lay out Massasoit Road and Mayflower Avenue as a public highway to near the Myles Standish cellar",
+        "quote": "Voted To instruct Selectmen to lay out as a public highway, Massasoit Road and Mayflower Avenue from Columbus Avenue to a point near the old Myles Standish cellar.",
+        "by": "Annual town meeting March 13, 1920, Town Report p. 83. Registry Plan Book 11 p. 555 (Massasoit Rd Taking, Feb 25 1921) is probably the resulting layout Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1920",
+        "pages": [
+          94
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Massasoit Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-06": [
+      {
+        "date": "1715-03-26",
+        "title": "Captain's Nook highway (30 ft) and a cart way down to the Bay through the Standish farm",
+        "quote": "a convenient cart way is allowed down to the Bay through the farm of said Standish, which is also allowed by said Standish's consent",
+        "by": "Selectmen Edward Southworth, John Simons, John Partridge",
+        "source": "etheridge-1893",
+        "pages": [
+          105,
+          106,
+          107
+        ],
+        "original": "Vol. a, p. 97",
+        "siteMatch": "assumed"
+      },
+      {
+        "date": "1766-03-31",
+        "title": "Captain's Nook highway re-laid with compass bearings; way through Capt. Wait Wadsworth's land down to the salt bay",
+        "quote": "there is a way through Capt. Wait Wadsworth's land, down to the salt bay, where it may be the most beneficial and least prejudicial to each other, forever",
+        "by": "Selectmen Ezra Arnold, John Wadsworth; accepted at Town Meeting",
+        "source": "etheridge-1893",
+        "pages": [
+          335,
+          336,
+          337
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      },
+      {
+        "date": "1930-03-01",
+        "title": "Town accepts the homesite of Myles Standish from the Standish Monument Association",
+        "quote": "Voted unanimously that the Town accept the homesite of Myles Standish, at Standish Shore, and send thanks to the Trustees of the Standish Monument Association.",
+        "by": "Annual town meeting March 1, 1930, Art. 15. Plan: Town of Duxbury Plan Book 2 p. 144 (\"Old Myles Standish Homestead including Shore Way to water\"). Deed from the Standish Monument Association not yet found Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1926",
+        "pages": [
+          790
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "WW-07": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1953-03-14",
+        "title": "Town accepts Longview Road as laid out by the Selectmen, from Captain's Hill Road to Midway Road",
+        "quote": "Under Article 32, Voted, to accept Longview Road as laid out by the Selectmen, from Captain's Hill Road to Midway Road, so-called, and raise and appropriate $800.00 to construct the same. (Yes 76, No 67).",
+        "by": "Annual town meeting March 14, 1953, Art. 32, Town Report p. 90. Registry Plan Book 11 p. 455 (Captains' Hill & Long View Rds Taking, Jul 10 1952) is probably the layout plan",
+        "source": "ar-1951",
+        "pages": [
+          537
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1956-03-10",
+        "title": "Town accepts the rest of Longview Road, from Midway Road to the shore",
+        "quote": "Under Article 52, it was voted to accept the remaining portion of Longview Road from Midway Road to the Shore, and raise and appropriate the sum of $350.00 for construction of the same.",
+        "by": "Annual town meeting March 10, 1956, Art. 52, Town Report p. 151. Registry Plan Book 11 pp. 470 and 554 (Longview Rd Taking, Feb 20 1956) are probably the layout plans",
+        "source": "ar-1956",
+        "pages": [
+          162
+        ]
+      }
+    ],
+    "WW-08": [
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1955-08-12",
+        "title": "Town accepts Midway Road and Elderberry Lane as laid out by the Selectmen",
+        "quote": "Under Article 5, it was voted unanimously to accept Midway Road and Elderberry Lane as laid out by the Selectmen and appropriate from available funds in the Treasury the sum of $3,000.00 to construct the same.",
+        "by": "Special town meeting August 12, 1955, Art. 5, Town Report p. 116. Whether the layout runs to the water is not yet checked against a plan",
+        "source": "ar-1951",
+        "pages": [
+          1154
+        ]
+      }
+    ],
+    "WW-09": [
+      {
+        "date": "1972-03-11",
+        "title": "Town votes to acquire Bay Farm (about 44 acres, Block P) for recreation; $200,000",
+        "quote": "acquire in Fee simple by purchase, or eminent domain, if necessary, for recreational purposes",
+        "by": "Annual town meeting March 11, 1972, Art. 21, Town Report pp. 36–37 (vote 413–97). Lot 25 is Land Court Plan 14792-6, filed with Certificate No. 47518 Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1971",
+        "pages": [
+          381,
+          382
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      }
+    ],
+    "08": [
+      {
+        "date": "1715-05-20",
+        "title": "Old landing place laid out as a common town landing; 40 ft highway to the Marshfield–Plymouth road",
+        "quote": "allowing all the ground on the Southerly side of the said fence to bluefish river channel, for a common landing place for said town",
+        "by": "Selectmen Edward Southworth, John Simons Sen., John Partridge; recorded by John Wadsworth, Town Clerk",
+        "source": "etheridge-1893",
+        "pages": [
+          107,
+          108
+        ],
+        "original": "Vol. a, p. 99",
+        "siteMatch": "assumed"
+      },
+      {
+        "date": "1718-03-28",
+        "title": "Town meeting: Abraham Samson may gate the highway, and grants the town the landing privilege forever",
+        "quote": "the benefit and privilege of the said landing place for the landing and carrying away their hay &c forever",
+        "by": "Town Meeting; signed Abraham Sampson",
+        "source": "etheridge-1893",
+        "pages": [
+          237
+        ],
+        "original": "Vol. a, p. 300",
+        "siteMatch": "assumed"
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1899-03-06",
+        "title": "1899 Report on Town Landings lists the Mill Pond landing on St. George Street as No. 6; the town adopts the landings as surveyed by Laurence Bradford and orders the surveys recorded at Plymouth",
+        "quote": "At Mill pond, by Blue Fish river, by town highway adjoining land formerly belonging to Amherst A. Frazer.",
+        "by": "Report on Town Landings by Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899, Town Report pp. 38–41; adopted at the annual town meeting March 6, 1899 (p. 41: \"that the town adopt the town landings as laid out by Mr. Bradford, that they be marked by proper stones, and the surveys be recorded in Plymouth and Town Clerk's office\"). The recorded survey is Registry Plan Book 2 p. 6, per the 1975 report (seen 2026-12-10; the sheet is stamped page 7). The report calls it \"the oldest landing in the town being first defined in 1715\", re-defined 1822 and 1834, and says part was sold to Samuel A. Frazer and others on Dec 30, 1840, Plymouth Deeds Book 201, Page 87 (deed not yet seen). The recorded Bradford plan (1902) shows No. 6 on St. George Street, beside the old lane to the Cushman place (today's Anchorage Lane)",
+        "source": "ar-1890",
+        "pages": [
+          789,
+          790,
+          791,
+          876
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "assumed",
+        "date": "1901-03-04",
+        "title": "Committee on Town Landings authorized to settle the question of the St. George Street landing and to buy adjoining land",
+        "quote": "Voted — That the committee on Town Landings be authorized to settle the question of the Town Landing on St. George street, employing counsel, if necessary, and to buy adjoining land.",
+        "by": "Annual town meeting March 4, 1901. The 1975 report ties St. George Street to 1899 landing No. 6 at the Mill Pond; the recorded Bradford plan (1902) shows it beside today's Anchorage Lane. Also quoted in the 1975 Town Landing Study Committee report",
+        "source": "ar-1901",
+        "pages": [
+          151
+        ]
+      },
+      {
+        "date": "1902-04",
+        "title": "Recorded survey of the landing \"By Old Mill Pond\" on St. George Street",
+        "quote": "Re-established November 1898 and October 1901 from the Town Records of laying-out in 1822, 1834 and 1840, besides being part of a grant acquired before 1715.",
+        "by": "Plan of the town landings surveyed by Laurence Bradford, sheet stamped \"Serial No. 2116 Page 7\"; noted as recorded with the Town Clerk and Plymouth Deeds, April 1902. The 1975 report cites it as Plan Book 2 p. 6; the page number is not yet reconciled. Shows two stone bounds on St. George Street with side lines running into the Mill Pond, next to an \"Old Lane\" leading to the Cushman place. That lane is taken to be today's Anchorage Lane, from the shape of the street, the pond and the Cushman land",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-2116-p7-town-landings-bradford-1.jpg",
+            "label": "Bradford plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "assumed"
+      }
+    ]
+  }
+}

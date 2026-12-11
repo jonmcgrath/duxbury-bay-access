@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "node generate-maps.js && node generate-all-sites-map.js && node generate-html.js && node generate-editor.js",
+    "build": "node tools/generate-maps.js && node tools/generate-all-sites-map.js && node tools/generate-html.js && node tools/generate-editor.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

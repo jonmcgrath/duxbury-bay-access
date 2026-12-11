@@ -55,7 +55,7 @@ Searched 2026-11-09 for: landing, highway, to the water, beach, flats, cove, Pow
 
 ## Page images and site links
 - Page images: `pages/p{printed page}.jpg`, rendered at 150 dpi from the PDF. PDF page = printed page + 6 (checked at printed pp. 94–124 and 236–340).
-- The site pages link to these images through `history.json` in the project root. The full PDF is gitignored and the page images are committed.
+- The site pages link to these images through `data/history.json`. The full PDF is gitignored and the page images are committed.
 
 ## Out of scope (not Duxbury Bay)
 - 1701 highway to the North River at the "Brick Kilns" past "land purchased for a landing place" (printed p. 95, Vol. a p. 35). This is the North River.

@@ -1,0 +1,49 @@
+# Findings: Jon's visit to the Plymouth County Registry of Deeds, 2026-12-10
+
+Jon photographed these pages at the Registry on 2026-12-10. Originals: `originals/*.pdf` (gitignored; also in Jon's Google Drive, "Ways to water"). Page images: `pages/`. Transcribed by Claude the same day. **The images are the primary source.** [?] marks an uncertain reading.
+
+## 1. Deed, George Loring to the Town of Duxbury, April 25, 1839 (Book 194, pp. 168-169): site 02 Old Cove
+The page shows "168)". The book number comes from the 1843 deed below, which cites "Book 194. folio 168". New to this project.
+
+> Know all men by these presents, That I, George Loring of Duxbury in the County of Plymouth, Commonwealth of Massachusetts Gentleman, In Consideration of the town of Duxbury relinquishing their right to a Road leading through said Loring's land known by the name of the Old Cove Road, upon the relinquishment whereof I do hereby acknowledge, do hereby give, grant, sell & convey unto the said town of Duxbury all the Land I own in and around the Old Cove within the following bounds Beginning at Henry Paldens [Paulding's?] North East corner, thence North six degs. East twenty five rods & twenty two links to a stake in Bradford Weston's range, thence in said Weston's range South eighty three degs. East to the Channell of Duck Hill River, thence down stream by said Channell until it strikes the line of the Cove Landing as run out by the town in 1834, thence as run out by the town by the West end of David Cushman's Boat house to the range of Nathaniel Weston, thence Westerly by said Weston's land to the East side of said Cove Road, thence by East side of said Road to the North End of the Road Located by the County Commissioners leading from Chas. Drew's Store to said Cove, then across said Road to the bounds first described, To have and to hold the afore granted premises to the said town of Duxbury, for their use and behoof forever [warranty covenants follow; Welthea Loring releases dower]
+
+Signed April 25, 1839, George Loring and Welthea Loring; witnesses Benja. Alden, Betsey Cushman; received May 23, 1839.
+First course: 25 rods 22 links = about 427 ft (calculated, 16.5 ft rods and 0.66 ft links).
+
+## 2. Deed, Town of Duxbury to George Loring, December 30, 1843 (Book 215, p. 28): site 02 Old Cove
+Matched to Book 215 p. 28 by parties, date and subject; no page number shows in the photo. **The photo ends at "Signed"; the signatures and recording note are on the next page and were not photographed.**
+
+> Know all men by these presents, That In accordance with a vote of the Town of Duxbury, in the County of Plymouth, taken Nov. 13. 1843. We the undersigned, Selectmen of the said Town, In consideration that George Loring of the said Town and County (Gentleman) opens a road leading through his land, and known by the name of the Old Cove road free from Gates and bars, we do hereby relinquish unto the said Loring his heirs and assigns forever, all right, title and interest in and to a certain landing known by the name of the Old Cove, conveyed to said Town by said George Loring through a deed bearing date April 25. 1839. and recorded at Plymouth May 23d 1839. Book 194. folio 168. for description of bounds &c, reference may be had to that deed. and the said Loring does hereby agree with the said Town that they retain the right, which they originally had before the giving of the above described deed, of the use of said Cove as a landing. To have and to hold the above described premises to him the said George Loring, his heirs and assigns, forever, and we do covenant with the said George Loring, that we will warrant & defend the premises against the claims and demands of all persons. In Witness Whereof, we have hereunto set our hands and seals this thirtieth day of December, in the year of our Lord, one thousand eight hundred and forty three.
+
+**This corrects the project's current record.** The 1899 Report on Town Landings says the deed provides "that the present landing place shall be forever reserved to the town". Those words are not in the deed. The deed gives back to Loring all the land he conveyed in 1839, and the town keeps the right it had *before* 1839 to use the cove as a landing (the 1834 layout). Loring's side was to keep Old Cove road open "free from Gates and bars". What that means for title today is a question for Town Counsel.
+
+## 3. Plan of the town landings, Laurence Bradford, C.E. (stamped "SERIAL NO. 2116 PAGE 7"): sites 02-07, 09
+Committee: Alfred E. Green (chairman), Laurence Bradford, Hamilton Wadsworth. "Recorded with Town Clerk April 1902 / Plymouth Deeds" (ditto marks under April 1902). Scale 50 ft to 1 inch, except the Mill Pond sketch at 40 ft.
+**Citation to confirm:** the 1975 report and TitleView call the recorded survey Plan Book 2 p. **6**; this sheet is stamped page **7**. Same plan by title, surveyor and content; the page number is not reconciled.
+
+| Sketch on plan | Project site | Plan note | Courses that can be read |
+|---|---|---|---|
+| At Powder Point End | 06 and 07 | Re-established Nov 26 [?], 1898 from County Commissioners' layout of January 4, 1870; town voted March 6, 1899 to record it as a "Highway to the Sea" | One area, from a line N 62 [?] E north of the bridge to a line S 19 [?] E past a "Large Rock", out to Duxbury Bay |
+| By Old Cove | 02 | Re-established Nov 7, 1898 from the town record of laying-out Dec 23 [?], 1834 | N 73 1/2 [?] W 130 [?] ft between two stone bounds; about 300 [?] ft north to a third bound; both side lines run "to the channel" of Duck Hill River |
+| By Drew's Salt Works | 03 | Re-established Nov 7, 1898 from laying-out Dec 23, 1834 | Back line N 61 [?] W; side lines N 13 [?] E to the **low water line**; "Large Rock" on the east line; right of way over land of W. J. [?] Adams |
+| By Simeon Soule's | 04 | Re-established July 28 [?], 1898 from laying-out Dec 23, 1834 and in 1803 | Three stone bounds; side lines "to the channel" |
+| By Clark Peterson's | 05 | Re-established July 28 [?], 1898 from laying-out Dec 23, 1834 | Lane from Powder Pt. Avenue; side lines "to the channel" |
+| By Old Mill Pond (**St. George Street**) | 08 (*assumed*; see change log) | Re-established Nov 1898 and Oct 1901 from layings-out in 1822, 1834 and 1840, "besides being part of a grant acquired before 1715" | Between two stone bounds on St. George St., side lines running into the Mill Pond; also shows the former eastern boundary "before deed from [...] Dec. 28 [?], 1840" |
+| By Old Mill Dam (Washington St. at the bridge) | 09 | Wharf "transferred to the Town by deeds from Nath. Ford and sons, and S. N. Gifford and others, dated April 9 [?], 1883 [?], recorded with Plymouth deeds, Bk. 498 [?] p. 404 [?] and Bk. 492 [?] p. 258 [?], and deed from James H. Killian dated May 15 [?], 190[?]"; Killian's was "the Easterly half and was a gift from him" | Wharf between Washington St. and Blue Fish River |
+
+Later landings listed on the plan ("all marked with stone bounds, accepted by the Town, and descriptions of them filed at the office of the Town Clerk"): Mattakeesett Court, by County Commissioners, 1899; by the Selectmen: Winsor Lane 1891, Water Street 1900, Josselyn Avenue 1897, near Captain's Hill 1894, near Halls Corner 1901.
+
+### What the plan settles
+- **Open question A (1975 findings): answered.** "By Old Mill Pond" on St. George Street and "By Old Mill Dam" on Washington Street are two separate landings. 1899 landing No. 6 (the 1715 landing) is **St. George Street, not site 09**. Matched to **site 08 Anchorage Lane** on 2026-12-11 (see change log).
+- **06 and 07:** the plan shows one landing at Powder Point End, on both sides of the bridge. That both modern sites fall inside it is *assumed* from the sketch; not measured.
+- **09 Bluefish River:** Killian **did** give his half of the wharf, by recorded deed. This answers the "did the town accept" loose end, subject to seeing the deed.
+- **11 Winsor Street:** laid out by the Selectmen in **1891**, so look in 1891-92, not 1909-15.
+
+## 4. Plan, "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass.", March 1, 1901 (stamped "Serial No. 1133 Page 227"): WW-02 to WW-05
+T. W. Herrick, surveyor; land of Chas. H. Porter, I. L. Rich and C. Frank Porter; scale 50 ft to 1 inch. The page number matches Plan Book 1 p. 227. Shows about 91 lots. Elder Brewster, Samoset, Sagamore and Massasoit Roads all run from Puritan Road to the shore of Duxbury Bay, with no lot drawn across the bay end. No note on the plan grants or dedicates the roads to the public.
+
+## Change log
+- **2026-12-11:** transcriptions rechecked against the photos. Records added to `data/history.json` (source `registry-2026`) for sites 02-07, 09-13 and WW-02 to WW-05. The 1843 Old Cove record was corrected, along with the copy in the 1975 findings. Four St. George Street records (1715, 1718, 1899, 1901) were moved from 09 to 08, and the 1902 survey was added there. Jon's Google Drive folder holds these four scans only.
+- **2026-12-11, St. George Street = 08 Anchorage Lane (*assumed*, strong):** the plan shows the landing at a bend in St. George Street beside an "old lane" to the Cushman place, which matches today's corner of St. George Street and Anchorage Lane (about 26 m from the 08 marker); the bylaw lists Anchorage Lane but not St. George Street, and the 1975 list does the reverse. Not checked on site. Jon asked for a separate St. George Street page and marker before this match was known.
+- **2026-12-11:** the page image of Book 194 p. 169 was cropped to the Loring deed (removing a hand and an unrelated deed). The uncropped scan is in `originals/`.
+- The Ford, Gifford and Killian book and page numbers were enlarged from the original scan and are still not readable; a closer photo of that note is needed.

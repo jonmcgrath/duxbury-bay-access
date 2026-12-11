@@ -10,7 +10,7 @@
 3. `node tools/town-report-pages.js show <item> <leaf>`: reads the whole page. Find the meeting date by reading back to the "annual/special town meeting held …" heading.
 4. `node tools/town-report-pages.js fetch <item> <n>`, then `python -I tools/shrink-page-images.py sources/duxbury-annual-reports/pages`: saves the page image as `pages/<years>/p<n>.jpg`.
 5. **Check the quote and the printed page number against the image.** The IA page-number map is wrong in places, and the OCR misreads names (e.g. "Rowland's" for Howland's, "Eushton" for Rushton).
-6. Add the record to `history.json` (source key `ar-<first year of volume>`, `pages: [n]`), then `node generate-html.js`.
+6. Add the record to `data/history.json` (source key `ar-<first year of volume>`, `pages: [n]`), then `node tools/generate-html.js`.
 
 ## What counts as a record (decided 2026-11-11)
 Only records of **how the town got, defined, or gave up its rights**: layouts, acceptances, deeds, gifts, purchases, takings, exchanges, quitclaims and boundary changes. Removed from `history.json`: 1975 committee recommendations, repair and construction money, street naming, and family background (31 records).
@@ -25,7 +25,7 @@ Only records of **how the town got, defined, or gave up its rights**: layouts, a
 | 09 | 1899/1900 | Town owns part of the Blue River Bridge wharf; Killian offers the rest | 1890–99, n870–871 | pp. 35–36 |
 | 12 | 1899/1900 | Charles C. Clapp gives the land for Water St to the shore | 1890–99, n871 | p. 36 |
 | 06/07 | 1900-03-05, 1902-03-03 | F. B. Knapp quitclaim exchange at Point End voted, then reversed | 1901–10, n15, n263 | p. 38 (1902) |
-| 09? | 1901-03-04 | Committee to settle the St. George Street landing and buy adjoining land | 1901–10, n151 | |
+| 08 (St. George Street) | 1901-03-04 | Committee to settle the St. George Street landing and buy adjoining land | 1901–10, n151 | |
 | 10 | 1902-03-03 | Build the County Commissioners' highway to include Mattakeesett Court; Irwin land damage $34.20 | 1901–10, n263, n242 | p. 38, p. 17 |
 | 03 | **1905-03-06** | Ellen F. Adams may move the way to the landing. **Corrects** the 1975 report's 1904 | 1901–10, n619 | p. 68 |
 | 13 | 1907-03-04 | Josselyn highway accepted | 1901–10, n891 | p. 52 |

@@ -37,4 +37,4 @@ Goal: find the recorded survey of each town landing. Bylaw Art. 300 §302 define
 
 ## 2026-11-11 update
 - **Plan Book 2 p. 6 is in TitleView**: Search Criteria → Plans → *Unindexed Plan Books (1–18)*, Book 2, Page 6 returns one PLAN row. "View Images" again did nothing in Chrome through the extension (third failure overall). It is probably a pop-up blocker; the site has a "Test Pop-up blockers" link. Jon to try in his own browser.
-- What is still needed at the Registry is listed in `../../RECORDS-TODO.md`.
+- What is still needed at the Registry is listed in `../../notes/RECORDS-TODO.md`.

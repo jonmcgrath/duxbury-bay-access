@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found — Duxbury Bay</title>
+  <style>body { font-family: Arial, Helvetica, sans-serif; margin: 60px auto; max-width: 560px; padding: 0 20px; color: #222; }</style>
+  <script>
+    // Old address -> new address. Written by tools/generate-html.js; do not edit by hand.
+    var MOVED = {
+      "editor.html": "tools/editor.html",
+      "all-sites-map.png": "images/all-sites-map.png",
+      "all-sites-base.png": "images/all-sites-base.png",
+      "Duxbury Bay Management Plan final 130118.pdf": "reference/Duxbury Bay Management Plan final 130118.pdf",
+      "scan_of_2009_conservation_land_and_other_points_of_interest.pdf": "reference/scan_of_2009_conservation_land_and_other_points_of_interest.pdf",
+      "WW-01-simeon-soules-landing": "04-simeon-soules-landing/index.html",
+      "WW-04-petersons-landing": "05-petersons-landing/index.html",
+      "05-powder-point-landing": "06-powder-point-landing/index.html",
+      "06-powder-point-bridge-west-end": "07-powder-point-bridge-west-end/index.html",
+      "07-anchorage-lane-landing": "08-anchorage-lane-landing/index.html",
+      "08-bluefish-river-landing": "09-bluefish-river-landing/index.html",
+      "14-water-street-landing": "12-water-street-landing/index.html",
+      "12-jocelyn-lane-landing": "13-jocelyn-lane-landing/index.html",
+      "15-harden-hill-road-landing": "14-harden-hill-road-landing/index.html",
+      "20-howlands-landing": "15-howlands-landing/index.html",
+      "21-landing-road-beach": "16-landing-road-beach/index.html",
+      "18-hicks-point-road-landing": "17-hicks-point-road-landing/index.html",
+      "04-shipyard-lane-ellison-beach": "WW-01-shipyard-lane-ellison-beach/index.html",
+      "WW-03-somerset-road": "WW-03-samoset-road/index.html",
+      "09-sagamore-road-landing": "WW-04-sagamore-road-landing/index.html",
+      "13-massasoit-road-landing": "WW-05-massasoit-road-landing/index.html",
+      "19-miles-standish-home-site": "WW-06-miles-standish-home-site/index.html",
+      "WW-05-longview-road": "WW-07-longview-road/index.html",
+      "16-elderberry-lane": "WW-08-elderberry-lane/index.html",
+      "17-bay-farm": "WW-09-bay-farm/index.html",
+      "22-island-creek-pond": "WW-10-island-creek-pond/index.html"
+    };
+    // The site lives at the domain root on Vercel and under /duxbury-bay-access/ on GitHub Pages.
+    var base = /^\/duxbury-bay-access(\/|$)/.test(location.pathname) ? '/duxbury-bay-access/' : '/';
+    var key = decodeURIComponent(location.pathname.slice(base.length)).replace(/\/(index(\.html)?)?$/, '');
+    if (Object.prototype.hasOwnProperty.call(MOVED, key)) location.replace(base + encodeURI(MOVED[key]) + location.hash);
+  </script>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p>This page may have moved. <a id="home" href="/">Go to the Duxbury Bay Public Access Points map</a>.</p>
+  <script>document.getElementById('home').href = base;</script>
+</body>
+</html>

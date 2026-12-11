@@ -31,10 +31,10 @@ Committee: Laurence Bradford and Hamilton Wadsworth, Jan 21, 1899. Accepted Marc
 | 3 | Foot of lane through land formerly of Simeon Soule, Duck Hill River | 1803 and 1834 | 04 Simeon Soule's |
 | 4 | Foot of lane through land of E. F. Adams, near former Drew's Salt Works | 1834 | 03 Drew Salt Works |
 | 5 | Old Cove, by new town road to Abram's Hill | 1834. "The most valuable one that the town possesses" | 02 Old Cove |
-| 6 | At Mill Pond, by Blue Fish River, by land formerly of Amherst A. Frazar | **1715**, re-defined 1822 and 1834. "Believed … to be the oldest landing in the town" | 09 Bluefish? See open question A |
+| 6 | At Mill Pond, by Blue Fish River, by land formerly of Amherst A. Frazar | **1715**, re-defined 1822 and 1834. "Believed … to be the oldest landing in the town" | 08 Anchorage Lane (*assumed*), **not** 09 (Bradford plan, seen 2026-12-10) |
 
 Deeds cited in the 1899 report:
-- **Old Cove:** Plymouth Deeds **Book 215, Page 28**, Dec 30, 1843, Town of Duxbury to George Loring. Part of the landing was conveyed, and "the present landing place shall be forever reserved to the town" (town meeting Nov 13, 1843).
+- **Old Cove:** Plymouth Deeds **Book 215, Page 28**, Dec 30, 1843, Town of Duxbury to George Loring. Part of the landing was conveyed, and "the present landing place shall be forever reserved to the town" (town meeting Nov 13, 1843). **Corrected 2026-12-10 from the deed itself:** those words are not in it. The town gave back all the land Loring conveyed in 1839 and kept its earlier right to use the cove as a landing. See `../plymouth-registry/visit-2026-12-10/FINDINGS.md`.
 - **Mill Pond (#6):** part sold to Samuel A. Frazar and others, Dec 30, 1840, Plymouth Deeds **Book 201, Page 87** (town meetings Nov 23 and Dec 7, 1840).
 - Jan 3, 1835 town meeting declined to sell any landings.
 - The 1899 committee excluded "the landing place at Captain's Hill, traded off to Stephen M. Allen".
@@ -59,7 +59,7 @@ Deeds cited in the 1899 report:
 - **Not in the 1975 report:** WW-07 Longview, WW-08 Elderberry.
 
 ## 5. Open questions this raises
-- **A. St. George Street vs. Bluefish River.** The 1975 report lists **16 shore landings**: Mattakeeset, Old Cove, Drew, Simeon Soule, Peterson, Powder Point (one site, both sides), **St. George Street (by Old Mill Pond)**, **Old Mill (Blue Fish River, by Old Mill Dam)**, Winsor, Water, Josselyn, Hardin Hill, Howlands, Landing Road, Hicks Point, Ford's Stand. It ties 1899 #6 to **St. George Street**. This project has no St. George Street site but has two Powder Point sites (06 and 07). So either 06 Powder Point Landing is misplaced or the project is missing St. George St. Check against Plan Book 2 p. 6. *Our history.json puts the 1715 landing on 09 Bluefish; that may belong to St. George St.*
+- **A. St. George Street vs. Bluefish River. ANSWERED 2026-12-10:** they are two separate landings, per the recorded Bradford plan, and St. George Street is taken to be 08 Anchorage Lane; see `../plymouth-registry/visit-2026-12-10/FINDINGS.md`. Original question: The 1975 report lists **16 shore landings**: Mattakeeset, Old Cove, Drew, Simeon Soule, Peterson, Powder Point (one site, both sides), **St. George Street (by Old Mill Pond)**, **Old Mill (Blue Fish River, by Old Mill Dam)**, Winsor, Water, Josselyn, Hardin Hill, Howlands, Landing Road, Hicks Point, Ford's Stand. It ties 1899 #6 to **St. George Street**. This project has no St. George Street site but has two Powder Point sites (06 and 07). So either 06 Powder Point Landing is misplaced or the project is missing St. George St. Check against Plan Book 2 p. 6. *Our history.json puts the 1715 landing on 09 Bluefish; that may belong to St. George St.*
 - **B. The "16 town landings" count** in the 2011 plan probably matches this list of 16, which includes Howland's. *Assumed.*
 - **C. 1975 recommendation format** (parking limits, foot landings) is a useful baseline for comparing current conditions.
 
