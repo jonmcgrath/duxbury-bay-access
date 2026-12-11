@@ -36,6 +36,9 @@ Only records of **how the town got, defined, or gave up its rights**: layouts, a
 | **16, 17** | **1909-09-02** | **Both landings and ways accepted**: over land of E. A. D. Foote, and over land of Joshua B. Weston, David H. Chandler and The Loring Company (new) | 1901–10, n1192 | p. 65 |
 | **10** | **1910** | **$400 paid to John A. Irwin for "upland and shore"** (new) | 1901–10, n1285 | p. 14 |
 | WW-05 | 1920-03-13 | Massasoit Rd and Mayflower Ave to be laid out | 1920–25, n94 | p. 83 |
+| **WW-05** | **1920-07-17** | **Massasoit Rd and Mayflower Ave layout accepted** (new 2026-12-11) | 1920–25, n97–98 | pp. 86–87 |
+| **WW-05** | **1921-03-12** | **South side of Massasoit Rd re-laid, superseding 1907 and 1920** (new) | 1920–25, n215 | p. 84 |
+| **WW-03** | **1942-03-07** | **Samoset Rd, Columbus Ave to Puritan Rd, accepted** (new) | 1941–45, n366 | p. 137 |
 | 16 | 1924-03-01 | Selectmen may relocate Landing Road for Timothy Coughlin (new) | 1920–25, n631 | |
 | 02 | 1924-03-01 | Old Cove land exchange with Clapp and Evans | 1920–25, n633 | p. 72 |
 | WW-06 | 1930-03-01 | Standish homesite accepted | 1926–30, n790 | |

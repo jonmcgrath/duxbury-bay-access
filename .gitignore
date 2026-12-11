@@ -10,3 +10,6 @@ sources/**/*.pdf
 
 # Internet Archive OCR of the Annual Town Reports (search index only; ~40 MB)
 sources/duxbury-annual-reports/ocr/
+
+# Private research notes (not for the public site or repo)
+notes/private/

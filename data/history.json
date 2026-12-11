@@ -804,6 +804,21 @@
     ],
     "WW-03": [
       {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Samoset Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
         "date": "1907-03-04",
         "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
         "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
@@ -829,9 +844,9 @@
       },
       {
         "date": "1941-03-01",
-        "title": "Town instructs the Selectmen to lay out part of Samoset Road as a public highway",
+        "title": "Town instructs the Selectmen to lay out Samoset Road inland, from Columbus Avenue to Puritan Road",
         "quote": "Voted that the Town instruct the Selectmen to lay out as a public highway that part of Samoset Road",
-        "by": "Annual town meeting March 1, 1941, Art. 36, Town Report p. 136. Plan: \"A part of the Old Standish and Elder Brewster Farms\", Registry Plan Book 2 p. 290. Registry Plan Book 11 p. 561 (Samoset Rd Taking, Feb 5 1942) is probably the resulting layout Also quoted in the 1975 Town Landing Study Committee report",
+        "by": "Annual town meeting March 1, 1941, Art. 36, Town Report p. 136. Plan: \"A part of the Old Standish and Elder Brewster Farms\", Registry Plan Book 2 p. 290. Accepted March 7, 1942 (next record). Also quoted in the 1975 Town Landing Study Committee report",
         "source": "ar-1941",
         "pages": [
           143
@@ -840,16 +855,13 @@
         "siteMatch": "verified"
       },
       {
-        "date": "1901-03-01",
-        "title": "Subdivision plan lays out Samoset Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
-        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
-        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
-        "source": "registry-2026",
-        "images": [
-          {
-            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
-            "label": "1901 plan"
-          }
+        "date": "1942-03-07",
+        "title": "Town accepts Samoset Road from Columbus Avenue inland to Puritan Road",
+        "quote": "voted that the Town accept a portion of Samoset Road from Columbus Avenue to Puritan Road so-called as laid out by the Selectmen",
+        "by": "Annual town meeting March 7, 1942, Art. 30, Town Report p. 137. Registry Plan Book 11 p. 561 (Samoset Rd Taking, Feb 5, 1942) is probably the plan",
+        "source": "ar-1941",
+        "pages": [
+          366
         ],
         "original": "",
         "siteMatch": "verified"
@@ -898,6 +910,21 @@
     ],
     "WW-05": [
       {
+        "date": "1901-03-01",
+        "title": "Subdivision plan lays out Massasoit Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
+        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
+        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
+        "source": "registry-2026",
+        "images": [
+          {
+            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
+            "label": "1901 plan"
+          }
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
         "date": "1907-03-04",
         "title": "Town accepts the Standish Shore ways (Elder Brewster, Samoset, Sagamore and Massasoit Roads) as laid out by the Selectmen",
         "quote": "Voted, to accept the ways at Standish Shore, as laid out by the Selectmen February 11, 1907. Columbus Avenue, leading from southwest corner of land of Caroline C. Rushton. Brewster Road, Samoset Road, Sagamore Road and Massasoit Road, all leading from Columbus Avenue to the shore.",
@@ -925,7 +952,7 @@
         "date": "1920-03-13",
         "title": "Selectmen instructed to lay out Massasoit Road and Mayflower Avenue as a public highway to near the Myles Standish cellar",
         "quote": "Voted To instruct Selectmen to lay out as a public highway, Massasoit Road and Mayflower Avenue from Columbus Avenue to a point near the old Myles Standish cellar.",
-        "by": "Annual town meeting March 13, 1920, Town Report p. 83. Registry Plan Book 11 p. 555 (Massasoit Rd Taking, Feb 25 1921) is probably the resulting layout Also quoted in the 1975 Town Landing Study Committee report",
+        "by": "Annual town meeting March 13, 1920, Town Report p. 83. This part runs inland from Columbus Avenue, not to the shore. Accepted July 17, 1920 (next record). Also quoted in the 1975 Town Landing Study Committee report",
         "source": "ar-1920",
         "pages": [
           94
@@ -934,16 +961,26 @@
         "siteMatch": "verified"
       },
       {
-        "date": "1901-03-01",
-        "title": "Subdivision plan lays out Massasoit Road from Puritan Road to the shore of Duxbury Bay (Plan Book 1 p. 227)",
-        "quote": "A Part of the Old Standish and Elder Brewster Farms, South Duxbury Mass., belonging to Chas. H. Porter, I. L. Rich & C. Frank Porter",
-        "by": "T. W. Herrick, surveyor; sheet stamped \"Serial No. 1133 Page 227\". No lot is drawn across the bay end of the road. The plan itself does not grant or dedicate the road to the public",
-        "source": "registry-2026",
-        "images": [
-          {
-            "file": "plan-serial-1133-p227-standish-shore-1901-1.jpg",
-            "label": "1901 plan"
-          }
+        "date": "1920-07-17",
+        "title": "Town accepts the layout of Massasoit Road and Mayflower Avenue, from Columbus Avenue inland to near the Myles Standish cellar",
+        "quote": "voted, unanimously, to accept the recommendation of the Selectmen and the layout of Massasoit Road and Mayflower Avenue, from Columbus Avenue to a point near the old Myles Standish cellar",
+        "by": "Special town meeting July 17, 1920, Town Report pp. 86–87. $500 voted for repairs",
+        "source": "ar-1920",
+        "pages": [
+          97,
+          98
+        ],
+        "original": "",
+        "siteMatch": "verified"
+      },
+      {
+        "date": "1921-03-12",
+        "title": "Town accepts a new layout of the south side of Massasoit Road, replacing the 1907 and 1920 layouts",
+        "quote": "Voted, to accept the layout by the Selectmen, on February 25, 1921, of the south side of Massasoit Road, to supersede the layouts of 1907 and 1920.",
+        "by": "Annual town meeting March 12, 1921, Town Report p. 84. Registry Plan Book 11 p. 555 (Massasoit Rd Taking) has the same date, Feb 25, 1921; the plan is not yet seen",
+        "source": "ar-1920",
+        "pages": [
+          215
         ],
         "original": "",
         "siteMatch": "verified"
