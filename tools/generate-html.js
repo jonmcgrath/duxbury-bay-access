@@ -228,11 +228,12 @@ function historySectionHTML(site) {
     const src = HISTORY.sources[r.source];
     usedSources.add(r.source);
     const label = src.pageLabel || 'p.';
-    // A record cites named images, scanned pages (both in the repo) or a web page.
-    const links = r.images
-      ? r.images.map(m => `<a href="../${src.pagesDir}/${m.file}" target="_blank" rel="noopener">${escapeHTML(m.label)} ↗</a>`).join('')
-      : r.pages
-      ? r.pages.map(p => `<a href="../${src.pagesDir}/p${p}.jpg" target="_blank" rel="noopener">${label} ${p} ↗</a>`).join('')
+    // A record cites scanned pages and/or named images (both in the repo), or else a web page.
+    // An image may name its own folder (dir), e.g. a Registry plan attached to a town-vote record.
+    const pageLinks = (r.pages || []).map(p => `<a href="../${src.pagesDir}/p${p}.jpg" target="_blank" rel="noopener">${label} ${p} ↗</a>`);
+    const imageLinks = (r.images || []).map(m => `<a href="../${m.dir || src.pagesDir}/${m.file}" target="_blank" rel="noopener">${escapeHTML(m.label)} ↗</a>`);
+    const links = pageLinks.length || imageLinks.length
+      ? pageLinks.concat(imageLinks).join('')
       : `<a href="${escapeHTML(r.url)}" target="_blank" rel="noopener">View source ↗</a>`;
     const where = r.pages ? `, ${label} ${r.pages.join(', ')}` : '';
     return `<li>

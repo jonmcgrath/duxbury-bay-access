@@ -54,7 +54,7 @@ Deeds cited in the 1899 report:
 - **WW-01 Shipyard Lane:** Eben H. Ellison deeded the land in 1943. Accepted unanimously under **Article 24, 1944** (Town Report 1944 p. 108). The deed is bounded "southeasterly by low water mark in Duxbury Bay". **Restrictions:** recreational use only; "restricted to the use of the residents of Duxbury and their guests"; no pier. *This confirms the gift and dates it. Deed book/page not given.*
 - **WW-02–WW-05 Elder Brewster, Samoset, Sagamore, Massasoit:** accepted as ways to the shore, laid out Feb 11, 1907 (Town Report 1907 p. 52); 1920 Massasoit Rd and Mayflower Ave laid out to near the Standish cellar; 1941 Art. 36 Samoset Rd laid out. The 1975 committee said town funds improved these to high water in 1907–08, that some were wrongly posted private, and asked for a Standish Shore committee.
 - **WW-06 Miles Standish homesite:** accepted **March 1, 1930, Art. 15**, from the Standish Monument Association. The committee said it "currently qualifies as a landing".
-- **WW-09 Bay Farm:** acquired 1972 Art. 21 (Block P lots 25, 11, 25-11, 25-J; $200,000; vote 413–97). Land Court Plan 14792-6.
+- **WW-09 Bay Farm:** acquired 1972 Art. 21 (Block P lots 25, 11, 25-11, 25-J; $200,000; vote 413–97). Lot 25 *excludes* Lots 39 and 40 on Land Court Plan 14792-6, Certificate 46518 (corrected 2026-12-14 from the 1972 Town Report and the plan itself).
 - **WW-10 Island Creek Pond:** "the Town's only documented fresh water way"; Town Plan Book 2 p. 111.
 - **Not in the 1975 report:** WW-07 Longview, WW-08 Elderberry.
 

@@ -19,7 +19,7 @@ Goal: find the recorded survey of each town landing. Bylaw Art. 300 §302 define
 | Captains' Hill & Long View Rds Taking | Jul 10 1952 | 11 / 455 | WW-07 Longview Road / WW-06 Miles Standish area |
 | Longview Rd Taking (R B Delano) | Feb 20 1956 | 11 / 470 | WW-07 Longview Road |
 | Longview Rd Taking (R B Delano) | Feb 20 1956 | 11 / 554 | WW-07 Longview Road |
-| Brewster St Taking | May 9 1956 | 11 / 471 | Possibly WW-02 Elder Brewster Rd. *Assumed.* |
+| Brewster St Taking | May 9 1956 | 11 / 471 | **Not WW-02.** Seen 2026-12-14: Brewster Street between Priscilla and Soule Avenues |
 | Island Creek Rd Layout | Feb 1 1962 | 12 / 723 | Near WW-10 Island Creek Pond. *Assumed.* |
 
 ## 2. TitleView online index (https://titleview.org/plymouthdeeds/)
@@ -38,3 +38,6 @@ Goal: find the recorded survey of each town landing. Bylaw Art. 300 §302 define
 ## 2026-11-11 update
 - **Plan Book 2 p. 6 is in TitleView**: Search Criteria → Plans → *Unindexed Plan Books (1–18)*, Book 2, Page 6 returns one PLAN row. "View Images" again did nothing in Chrome through the extension (third failure overall). It is probably a pop-up blocker; the site has a "Test Pop-up blockers" link. Jon to try in his own browser.
 - What is still needed at the Registry is listed in `../../notes/RECORDS-TODO.md`.
+
+## 2026-12-14 update
+- Jon photographed every plan in the table above and most of the deeds on the list. Results, including the 1944 bylaw map (it does not mark the landings) and the plan-page numbering pattern: `visit-2026-12-14/FINDINGS.md`.
