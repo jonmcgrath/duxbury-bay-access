@@ -70,3 +70,10 @@ Jon asked on 2026-12-14 to keep these on the follow-up list. Each is used on the
 - [ ] **WW-02 to WW-07 layout plans:** that each Plan Book 11 plan goes with the town vote of the same year (matched by date only).
 - [ ] **16 Landing Road:** that Bk 1040 p. 583 is the 1909 Foote layout or gift. Settled once the deed is seen (section 1).
 - [ ] **Readings marked [?]** in the 12-14 findings, e.g. the Killian deed bound "43 [?] ft" and the 1903 plan's "March 1 [?]". Check against a sharper photo if one is taken.
+
+## 7. Site points that sit in the water (found 2026-12-14)
+The parcel close-ups (`tools/generate-parcel-maps.js`, MassGIS parcels and 2023 aerial photos) show four site points from `data/sites.json` offshore. Those maps are drawn wider until the points are checked. Distances are from the point to the nearest assessor parcel on the named street.
+- [ ] **05 Peterson's Landing:** the address is "78 George Street (Saint George Street)", but the point is about 1.1 km from every St. George Street parcel. That also matters for the 08 assumption: is Peterson's a second St. George Street landing?
+- [ ] **07 Powder Point Bridge (West End):** the point is in the water about 90 m from the town parcel at 0 Powder Point Ave.
+- [ ] **14 Harden Hill Road Landing:** the point is about 190 m offshore from the nearest Harden Hill Road parcel (60 Harden Hill Rd).
+- [ ] **17 Hicks Point Road Landing:** the point is in the water, about 75 m from 48 Hicks Point Rd.
