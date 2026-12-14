@@ -59,3 +59,14 @@ Legend: **[R]** Registry (TitleView online or 50 Obery St, Plymouth) · **[TC]**
 - [ ] Whether Landing Road was relocated for Timothy Coughlin after the 1924 vote.
 - [ ] The Howland's acquisition article of about 1965 (1961–65 volume, leaf 678): find the outcome.
 - [ ] Reconcile Howland's: NSRWA says bought 1894; the town accepted the "road and landing near Allen's wharf" on March 4, 1895.
+
+## 6. Assumptions from the 2026-12-14 visit still to check
+Jon asked on 2026-12-14 to keep these on the follow-up list. Each is used on the site or in the findings, but none has been checked against a second source. Details: `../sources/plymouth-registry/visit-2026-12-14/FINDINGS.md`.
+- [ ] **02 Old Cove:** that the 1940 Old Cove Road layout (Plan Bk 11 p. 558) is the same "Old Cove road" named in the 1839 and 1843 deeds. The acceptance date on the plan is not legible. Check: [TC] the 1940 town vote, or the road's route on the 1843 deed.
+- [ ] **Bradford plan page number:** that "Plan Book 2 p. 6" (the citation) and the stamped "Serial No. 2116 Page 7" are the same plan, a numbering quirk. The 1903 Herrick plan shows the same offset (cited p. 290, stamped 291). Check: ask the Registry counter how the Serial No. stamps relate to the old plan-book pages.
+- [ ] **Bradford plan date:** the header reads "instituted by the Town March 6th 189[3?]". 1899 is assumed, because the 1899 town meeting was March 6. Check: the 1899 town report for the vote, or a sharper photo of the header.
+- [ ] **08 St. George Street:** that the 1840 deed to the Frazar heirs (Bk 201 pp. 86–87) concerns today's 08 Anchorage Lane / St. George Street landing (see also section 5, first item).
+- [ ] **WW-09 Bay Farm:** that Lot 39 (Gertrude Powell's 1975 gift) is part of Bay Farm today, and what became of Lot 40.
+- [ ] **WW-02 to WW-07 layout plans:** that each Plan Book 11 plan goes with the town vote of the same year (matched by date only).
+- [ ] **16 Landing Road:** that Bk 1040 p. 583 is the 1909 Foote layout or gift. Settled once the deed is seen (section 1).
+- [ ] **Readings marked [?]** in the 12-14 findings, e.g. the Killian deed bound "43 [?] ft" and the 1903 plan's "March 1 [?]". Check against a sharper photo if one is taken.

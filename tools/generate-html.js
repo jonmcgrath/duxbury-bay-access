@@ -687,7 +687,12 @@ function generateRedirects() {
   const vercel = JSON.parse(fs.readFileSync(vercelFile, 'utf8'));
   // Parentheses, colons etc. are pattern syntax in Vercel sources; none are used today.
   vercel.redirects = [
-    ...Object.entries(redirects).map(([from, to]) => ({ source: `/${from}/:path*`, destination: `/${to}/index.html`, permanent: false })),
+    // Vercel's `/:path*` pattern does not match the bare folder with a trailing
+    // slash ("/old-folder/" gave 404 on 2026-12-14), so that form gets its own rule.
+    ...Object.entries(redirects).flatMap(([from, to]) => [
+      { source: `/${from}/`, destination: `/${to}/index.html`, permanent: false },
+      { source: `/${from}/:path*`, destination: `/${to}/index.html`, permanent: false },
+    ]),
     ...Object.entries(files).map(([from, to]) => ({ source: encodeURI(`/${from}`), destination: encodeURI(`/${to}`), permanent: false })),
   ];
   fs.writeFileSync(vercelFile, JSON.stringify(vercel, null, 2) + '\n', 'utf8');

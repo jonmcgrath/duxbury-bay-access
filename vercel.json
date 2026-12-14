@@ -3,8 +3,18 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/WW-01-simeon-soules-landing/",
+      "destination": "/04-simeon-soules-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/WW-01-simeon-soules-landing/:path*",
       "destination": "/04-simeon-soules-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/WW-04-petersons-landing/",
+      "destination": "/05-petersons-landing/index.html",
       "permanent": false
     },
     {
@@ -13,8 +23,18 @@
       "permanent": false
     },
     {
+      "source": "/05-powder-point-landing/",
+      "destination": "/06-powder-point-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/05-powder-point-landing/:path*",
       "destination": "/06-powder-point-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/06-powder-point-bridge-west-end/",
+      "destination": "/07-powder-point-bridge-west-end/index.html",
       "permanent": false
     },
     {
@@ -23,8 +43,18 @@
       "permanent": false
     },
     {
+      "source": "/07-anchorage-lane-landing/",
+      "destination": "/08-anchorage-lane-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/07-anchorage-lane-landing/:path*",
       "destination": "/08-anchorage-lane-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/08-bluefish-river-landing/",
+      "destination": "/09-bluefish-river-landing/index.html",
       "permanent": false
     },
     {
@@ -33,8 +63,18 @@
       "permanent": false
     },
     {
+      "source": "/14-water-street-landing/",
+      "destination": "/12-water-street-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/14-water-street-landing/:path*",
       "destination": "/12-water-street-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/12-jocelyn-lane-landing/",
+      "destination": "/13-jocelyn-lane-landing/index.html",
       "permanent": false
     },
     {
@@ -43,8 +83,18 @@
       "permanent": false
     },
     {
+      "source": "/15-harden-hill-road-landing/",
+      "destination": "/14-harden-hill-road-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/15-harden-hill-road-landing/:path*",
       "destination": "/14-harden-hill-road-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/20-howlands-landing/",
+      "destination": "/15-howlands-landing/index.html",
       "permanent": false
     },
     {
@@ -53,8 +103,18 @@
       "permanent": false
     },
     {
+      "source": "/21-landing-road-beach/",
+      "destination": "/16-landing-road-beach/index.html",
+      "permanent": false
+    },
+    {
       "source": "/21-landing-road-beach/:path*",
       "destination": "/16-landing-road-beach/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/18-hicks-point-road-landing/",
+      "destination": "/17-hicks-point-road-landing/index.html",
       "permanent": false
     },
     {
@@ -63,8 +123,18 @@
       "permanent": false
     },
     {
+      "source": "/04-shipyard-lane-ellison-beach/",
+      "destination": "/WW-01-shipyard-lane-ellison-beach/index.html",
+      "permanent": false
+    },
+    {
       "source": "/04-shipyard-lane-ellison-beach/:path*",
       "destination": "/WW-01-shipyard-lane-ellison-beach/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/WW-03-somerset-road/",
+      "destination": "/WW-03-samoset-road/index.html",
       "permanent": false
     },
     {
@@ -73,8 +143,18 @@
       "permanent": false
     },
     {
+      "source": "/09-sagamore-road-landing/",
+      "destination": "/WW-04-sagamore-road-landing/index.html",
+      "permanent": false
+    },
+    {
       "source": "/09-sagamore-road-landing/:path*",
       "destination": "/WW-04-sagamore-road-landing/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/13-massasoit-road-landing/",
+      "destination": "/WW-05-massasoit-road-landing/index.html",
       "permanent": false
     },
     {
@@ -83,8 +163,18 @@
       "permanent": false
     },
     {
+      "source": "/19-miles-standish-home-site/",
+      "destination": "/WW-06-miles-standish-home-site/index.html",
+      "permanent": false
+    },
+    {
       "source": "/19-miles-standish-home-site/:path*",
       "destination": "/WW-06-miles-standish-home-site/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/WW-05-longview-road/",
+      "destination": "/WW-07-longview-road/index.html",
       "permanent": false
     },
     {
@@ -93,13 +183,28 @@
       "permanent": false
     },
     {
+      "source": "/16-elderberry-lane/",
+      "destination": "/WW-08-elderberry-lane/index.html",
+      "permanent": false
+    },
+    {
       "source": "/16-elderberry-lane/:path*",
       "destination": "/WW-08-elderberry-lane/index.html",
       "permanent": false
     },
     {
+      "source": "/17-bay-farm/",
+      "destination": "/WW-09-bay-farm/index.html",
+      "permanent": false
+    },
+    {
       "source": "/17-bay-farm/:path*",
       "destination": "/WW-09-bay-farm/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/22-island-creek-pond/",
+      "destination": "/WW-10-island-creek-pond/index.html",
       "permanent": false
     },
     {
