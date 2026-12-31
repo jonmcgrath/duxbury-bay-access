@@ -1,8 +1,10 @@
-# Records still to find (as of 2026-12-14)
+# Records still to find (as of 2026-12-31)
 
 **2026-12-10:** Jon photographed four records at the Registry. Transcriptions and findings: `../sources/plymouth-registry/visit-2026-12-10/FINDINGS.md`.
 
 **2026-12-14:** second Registry visit; most of section 1 found. Findings: `../sources/plymouth-registry/visit-2026-12-14/FINDINGS.md`.
+
+**2026-12-31:** scan from Town Hall. It has the written layouts for 11, 13 and 14; the Mattakeeset page was from the wrong book. Findings: `../sources/duxbury-town-clerk/scan-2026-12-31/FINDINGS.md`.
 
 Everything that can be found online has been searched: the 1642–1770 town records, the 1975 Town Landing Study Committee report, and every Duxbury Annual Town Report on Internet Archive from 1879 to 2014. What is left needs the **Plymouth County Registry of Deeds**, the **Town Clerk**, or a report that is not online. Process and full citations: `../sources/duxbury-annual-reports/FINDINGS.md`.
 
@@ -32,7 +34,10 @@ Legend: **[R]** Registry (TitleView online or 50 Obery St, Plymouth) · **[TC]**
 - [ ] **Question for Jon:** three Ellison family deeds on Powder Point Avenue (Bk 11843 p. 72, 1993; Bk 15648 p. 273, 1997; Bk 15886 p. 99, 1998) were photographed 2026-12-14, but they were not on the request list and Jon doesn't remember why he pulled them. The back of p. 99 shows "by the Town Landing", so they may abut 06/07. Keep, drop, or get Bk 15886 p. 100?
 
 ## 2. Layouts the town accepted but whose plans are with the Town Clerk
-- [ ] **[TC] Town Plan Book 1**: p. 4 Mattakeeset Ct, p. 5 Blue Fish River, p. 16 Howland's, p. 17 Hardin Hill, pp. 70–71 Standish Shore, p. 75.
+- [ ] **[TC] The 1903 change to the Harden Hill layout** (14), accepted Aug 25, 1903: the new description or plan. It replaced part of the 1901 bounds.
+- [ ] **[TC] The typed volume of town layouts** scanned 2026-12-31 (we have pp. 4 and 140). Ask for its title, its index, and **pp. 139 and 141**: p. 140 starts partway through Bradford's statement of bounds, so p. 139 may cover Water Street, Captain's Hill and Mattakeesett Court (*assumed*). Also look in it for the Feb 11, 1907 Standish Shore layout.
+- [ ] **[TC] Vote accepting the 1897 Josselyn Avenue layout** (13): not in the printed 1897 or 1898 reports.
+- [ ] **[TC] Town Plan Book 1** (the *plans*, not the typed volume; the p. 4 received 2026-12-31 was from the typed one): p. 4 Mattakeeset Ct, p. 5 Blue Fish River, p. 16 Howland's, p. 17 Hardin Hill, pp. 70–71 Standish Shore, p. 75.
 - [ ] **[TC] Town Plan Book 2**: p. 111 Island Creek Pond way, p. 113 Water St extension, p. 144 Standish homestead and Shore Way, p. 147 "Town Landings as recorded at Plymouth", p. 148 Landing Road (9/12/09).
 - [ ] **[TC] Layout plans for the 1908 Water St landing and the two Sept 2, 1909 landings** (16 Foote; 17 Weston, Chandler and Loring Co.). Plan Book 2 p. 148 is probably the Foote one.
 - [ ] **[TC] "Duxbury Deeds Book 2"**: the town kept its own deed books (the 1901 oyster grant is "recorded in Duxbury Deeds Book 2, pages 366 and 367"). Ask whether landing deeds were copied there.
@@ -46,8 +51,8 @@ Legend: **[R]** Registry (TitleView online or 50 Obery St, Plymouth) · **[TC]**
 ## 4. Sites with no conveyance record yet
 | Site | What is known | Next |
 |---|---|---|
-| 11 Winsor Street | 1908: Selectmen "taken preliminary steps"; 1893 land damage paid to J. W. Seaver for Winsor St | Bradford plan says laid out by the Selectmen **1891**: check the 1891–92 town reports and [TC] |
-| 14 Harden Hill | Only the 1904 layout change (*assumed*) | [TC] Town Plan Book 1 p. 17 |
+| 11 Winsor Street | **Found 2026-12-31:** laid out Apr 20, 1891, accepted Aug 5, 1891 | Width and shore end are not stated: [TC] the 1891 layout itself |
+| 14 Harden Hill | **Found 2026-12-31:** laid out Nov 6, 1901 to low water, accepted Mar 3, 1902, changed Aug 25, 1903 | [TC] the 1903 layout; Town Plan Book 1 p. 17 |
 | WW-10 Island Creek Pond | Town Plan Book 2 p. 111 only; 1977 conservation purchase of 10 acres on the pond (not the way) | [TC] Plan Book 2 p. 111 |
 | 01 Ford's Stand | Only the 1897 beach highway (*assumed*) | County Commissioners or Duxbury Beach records |
 

@@ -28,6 +28,9 @@ Only records of **how the town got, defined, or gave up its rights**: layouts, a
 | 08 (St. George Street) | 1901-03-04 | Committee to settle the St. George Street landing and buy adjoining land | 1901–10, n151 | |
 | 10 | 1902-03-03 | Build the County Commissioners' highway to include Mattakeesett Court; Irwin land damage $34.20 | 1901–10, n263, n242 | p. 38, p. 17 |
 | 03 | **1905-03-06** | Ellen F. Adams may move the way to the landing. **Corrects** the 1975 report's 1904 | 1901–10, n619 | p. 68 |
+| **11** | **1891-08-05** | **Winsor Lane layout accepted and ordered built** (new 2026-12-31) | 1890–99, n119, n108 | pp. 40, 29 |
+| **14** | **1902-03-03** | **Road over Baldwin and Marsh land accepted** (Harden Hill; new 2026-12-31) | 1901–10, n264, n243 | pp. 39, 18 |
+| 14 | **1903-08-25** | Harden Hill layout changed, rest of old layout discontinued. **Corrects** the 1975 report's 1904 | 1901–10, n379–380 | pp. 58–59 |
 | 13 | 1907-03-04 | Josselyn highway accepted | 1901–10, n891 | p. 52 |
 | WW-02–05 | 1907-03-04 | Standish Shore ways (Columbus Ave, Brewster, Samoset, Sagamore, Massasoit Rds) accepted "to the shore" | 1901–10, n892 | p. 53 |
 | 11, 16, 17 | 1908 | Committee on Town Landings: Winsor St first steps; Foote offers land; Irwin offers salt meadow | 1901–10, n1028–1029 | pp. 43–44 |

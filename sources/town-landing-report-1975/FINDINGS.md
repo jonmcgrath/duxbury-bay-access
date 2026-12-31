@@ -45,7 +45,7 @@ Deeds cited in the 1899 report:
 - **09 Bluefish River (Old Mill Dam):** 1900 Art. 11 wharf near Blue River Bridge (J. H. Killian offered his part); 1904 engine-house article; **1916** voted to move the southerly line stones 2 ft north (Town Report 1916 p. 90).
 - **01 Ford's Stand:** 1897–98 highway from Cut Island to the Hummock accepted, $500; 1931 Art. 16 $10,000 Gurnet Rd extension to Pine Point. *No landing layout cited.*
 - **06/07 Powder Point:** 1899 "Highway to the Sea"; 1902 F. B. Knapp quitclaim reversed; 1916 King Caesar Rd junction improvement; 1922 Cedar Pond landing article postponed.
-- **14 Harden Hill:** 1941 Art. 32 named "Hardin Hill Road" (Town Report 1941 p. 136); 1904 p. 58 layout change through Sisters of St. Margaret land.
+- **14 Harden Hill:** 1941 Art. 32 named "Hardin Hill Road" (Town Report 1941 p. 136); layout change through Sisters of St. Margaret land, voted **Aug 25, 1903** (Town Report pp. 58–59; the 1975 report gives 1904; corrected 2026-12-31 from the original page).
 - **17 Hicks Point and 16 Landing Road:** 1906 report recommends both; **March 8, 1909** voted that Selectmen lay out a landing at Hicks Point "and another through the property of Mrs. Foote", $500. Town plan dated 9/12/09 for Landing Road.
 - **15 Howland's:** 1895 Art. 10; voted **March 4, 1895** (the report prints it in the 1896 Town Report; corrected 2026-11-11 from the original page) to accept "the road and landing near Allen's Wharf … as laid out by the Selectmen"; 1915 road repairs; 1931 Art. 40 named Howland's Lane. **This conflicts with the NSRWA claim that the town bought it in 1894.** *Unresolved.*
 - **13 Jocelyn ("Josselyn Avenue"):** March 4, 1907 highway accepted over land of John E. Josselyn.
