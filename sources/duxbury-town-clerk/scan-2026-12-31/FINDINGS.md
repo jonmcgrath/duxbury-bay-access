@@ -1,6 +1,6 @@
 # Findings: Town Hall scan, 2026-12-31
 
-Jon scanned these photocopies from Town Hall on 2026-12-31. Original: `originals/Warranty Deed.pdf` (3 pages; gitignored; also in Jon's Google Drive folder "Ways to water"). The file name is misleading: **there is no warranty deed in it.** Claude read every page the same day. *Assumed* = not checked against another source.
+Jon scanned these photocopies from Town Hall on 2026-12-31. Original: `originals/Warranty Deed.pdf` (3 pages) and `originals/Howlands.pdf` (1 page, the missing third sheet, scanned later the same day); both gitignored, both also in Jon's Google Drive folder "Ways to water". The first file's name is misleading: **there is no warranty deed in it.** Claude read every page the same day. *Assumed* = not checked against another source.
 
 **What it is:** pages from a typed copy of older town way and landing records. The volume's title does not show. It is a **secondary source**; the handwritten layout book or the filed plan is the primary one.
 
@@ -9,12 +9,24 @@ Jon scanned these photocopies from Town Hall on 2026-12-31. Original: `originals
 | 1 | 4 | "Mattakeesett" | A 1721/22 way and the 1683/84 Duxbury-Marshfield line | No |
 | 2 | 140 | "Harden Hill" | Layouts at Josselyn's Avenue (1897), Winsor's Lane (1891), Harden Hill Road (1901) | **Yes: 11, 13, 14** |
 | 3 | 4 | "Mattakeesett" | **The same sheet as scan page 1**, scanned twice (same creases) | No |
+| `Howlands.pdf` | 126 | "Howland" | Town Landing on the south side of Captain's Hill, as relocated Oct 20, 1894; also an inland highway layout of Feb 11, 1895 | **Yes: 15** (the landing only) |
 
-So the file holds two different documents, not three. If there was a third sheet, it was not scanned.
+The first file holds two different documents, not three. Jon confirmed on 2026-12-31 that `Howlands.pdf` is the missing third sheet.
 
 ## Were these what we asked for?
 - **Harden Hill: a better record than the one asked for.** The request was Town Plan Book 1 p. 17 (a plan). This is the written 1901 layout, which gives the bounds and runs to low water. The plan is still wanted.
+- **Howland's: a better record than the one asked for.** The request was Town Plan Book 1 p. 16 (a plan). This is the written 1894 layout, with bounds and a 40-foot width. The plan is still wanted.
 - **Mattakeeset: no.** The request was **Town Plan Book 1** p. 4, a plan. This is p. 4 of the typed volume, which seems to be a mix-up of two books that both have a page 4 (*assumed*). Nothing on it concerns Mattakeeset Court or a landing.
+
+## Page 126 (transcribed; checked against the image)
+> **Town Landing on South Side of Captain's Hill, as relocated by the Selectmen October 20th, 1894.** Intersecting with the highway on the southerly side of same at a point one hundred and ninety-eight and eight tenths (198.8) feet from corner of land formerly belonging to John Wadsworth on a course South thirty-three and one quarter degree East at a stone set in the ground thence South forty degrees West 361½ feet to a stone set in the ground, thence South twenty-seven and three-quarters degrees West 93 feet to a stone on the shore, and near the easterly abutment of Allen's Wharf. The landing road to be forty-feet wide and on the easterly side of above described line. Duxbury, Oct. 25, 1894. E. H. Chandler, Surveyor. Received and recorded October 27, 1894, George H. Stearns, Town Clerk. Accepted, March 4, 1895 - George H. Stearns, Town Clerk.
+
+- **It matches the printed votes:** Sept 15, 1894, the Selectmen to "consult with Mr. Stephen M. Allen's heirs and agree on the Landing back of Captain's Hill" (Town Report p. 49, 1890-99 n368), and the March 4, 1895 acceptance (n502).
+- **"Relocated"** means an older landing stood here before 1894. Its first layout has not been found.
+- **No purchase found.** The NSRWA's "bought in 1894" is probably this relocation (*assumed*).
+- **The line ends at "a stone on the shore".** Unlike Harden Hill, this layout does not mention low water.
+- Drive's automatic text drops the ½ in 361½; the image shows it.
+- **Second entry, not used:** a highway from Mayflower Street at Chandler to Tremont Street, laid out Feb 11, 1895. It is inland.
 
 ## Page 140 (transcribed; checked against the image)
 > **At Josselyn's Avenue.** As laid out by the Selectmen August 17, 1897 - set four bounds at this place - 1st at northern side of avenue at end of course S 65°E 19 rods 2 links; 2nd at the southerly side of avenue opposite the first bound named above 40 feet distant; 3rd on the northerly side of avenue on the course S 72°E at a point on the bank 54 feet distant from the ordinary high water line; 4th on the southerly side of avenue opposite last named bound 40 feet distant.

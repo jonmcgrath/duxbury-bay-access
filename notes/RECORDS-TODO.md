@@ -35,9 +35,9 @@ Legend: **[R]** Registry (TitleView online or 50 Obery St, Plymouth) · **[TC]**
 
 ## 2. Layouts the town accepted but whose plans are with the Town Clerk
 - [ ] **[TC] The 1903 change to the Harden Hill layout** (14), accepted Aug 25, 1903: the new description or plan. It replaced part of the 1901 bounds.
-- [ ] **[TC] The typed volume of town layouts** scanned 2026-12-31 (we have pp. 4 and 140). Ask for its title, its index, and **pp. 139 and 141**: p. 140 starts partway through Bradford's statement of bounds, so p. 139 may cover Water Street, Captain's Hill and Mattakeesett Court (*assumed*). Also look in it for the Feb 11, 1907 Standish Shore layout.
+- [ ] **[TC] The typed volume of town layouts** scanned 2026-12-31 (we have pp. 4, 126 and 140). Ask for its title, its index, and **pp. 139 and 141**: p. 140 starts partway through Bradford's statement of bounds, so p. 139 may cover Water Street, Captain's Hill and Mattakeesett Court (*assumed*). Also look in it for the Feb 11, 1907 Standish Shore layout.
 - [ ] **[TC] Vote accepting the 1897 Josselyn Avenue layout** (13): not in the printed 1897 or 1898 reports.
-- [ ] **[TC] Town Plan Book 1** (the *plans*, not the typed volume; the p. 4 received 2026-12-31 was from the typed one): p. 4 Mattakeeset Ct, p. 5 Blue Fish River, p. 16 Howland's, p. 17 Hardin Hill, pp. 70–71 Standish Shore, p. 75.
+- [ ] **[TC] Town Plan Book 1** (the *plans*, not the typed volume; the p. 4 received 2026-12-31 was from the typed one): p. 4 Mattakeeset Ct, p. 5 Blue Fish River, p. 16 Howland's (we now have the written 1894 layout; the plan is still wanted), p. 17 Hardin Hill, pp. 70–71 Standish Shore, p. 75.
 - [ ] **[TC] Town Plan Book 2**: p. 111 Island Creek Pond way, p. 113 Water St extension, p. 144 Standish homestead and Shore Way, p. 147 "Town Landings as recorded at Plymouth", p. 148 Landing Road (9/12/09).
 - [ ] **[TC] Layout plans for the 1908 Water St landing and the two Sept 2, 1909 landings** (16 Foote; 17 Weston, Chandler and Loring Co.). Plan Book 2 p. 148 is probably the Foote one.
 - [ ] **[TC] "Duxbury Deeds Book 2"**: the town kept its own deed books (the 1901 oyster grant is "recorded in Duxbury Deeds Book 2, pages 366 and 367"). Ask whether landing deeds were copied there.
@@ -63,7 +63,8 @@ Legend: **[R]** Registry (TitleView online or 50 Obery St, Plymouth) · **[TC]**
 - [ ] The 1906 vote authorizing the committee to negotiate with Hicks Point and Foote/Crosby owners (the OCR did not find it; the 1975 report cites Town Report 1906 p. 61).
 - [ ] Whether Landing Road was relocated for Timothy Coughlin after the 1924 vote.
 - [ ] The Howland's acquisition article of about 1965 (1961–65 volume, leaf 678): find the outcome.
-- [ ] Reconcile Howland's: NSRWA says bought 1894; the town accepted the "road and landing near Allen's wharf" on March 4, 1895.
+- [x] Reconcile Howland's: NSRWA says bought 1894. **Found 2026-12-31:** the Selectmen *relocated* an existing landing on Oct 20, 1894, after a Sept 15, 1894 vote to agree on it with Stephen M. Allen's heirs; accepted March 4, 1895. No purchase or payment was found, so the 1894 "purchase" is probably this relocation (*assumed*).
+- [ ] **Howland's before 1894:** "relocated" means there was an older landing on the south side of Captain's Hill. Find its first layout: [TC] the typed volume's index and the original town records. Also [R] any 1894–95 deed or release from the heirs of Stephen M. Allen to the town.
 
 ## 6. Assumptions from the 2026-12-14 visit still to check
 Jon asked on 2026-12-14 to keep these on the follow-up list. Each is used on the site or in the findings, but none has been checked against a second source. Details: `../sources/plymouth-registry/visit-2026-12-14/FINDINGS.md`.

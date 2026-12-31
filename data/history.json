@@ -80,8 +80,8 @@
       "pagesDir": "sources/plymouth-registry/visit-2026-12-14/pages"
     },
     "town-clerk-2026-12-31": {
-      "title": "Duxbury Town Clerk, typed copy of town way and landing layouts (page 140)",
-      "detail": "Photocopy from Duxbury Town Hall, scanned 2026-12-31 for this project. A typed copy of older handwritten records, so a secondary source: check it against the original layout book. The title of the typed volume is not shown on the page.",
+      "title": "Duxbury Town Clerk, typed copy of town way and landing layouts (pages 126 and 140)",
+      "detail": "Photocopies from Duxbury Town Hall, scanned 2026-12-31 for this project. A typed copy of older handwritten records, so a secondary source: check it against the original layout book. The title of the typed volume is not shown on the pages.",
       "pagesDir": "sources/duxbury-town-clerk/scan-2026-12-31/pages"
     }
   },
@@ -366,10 +366,37 @@
     ],
     "15": [
       {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1894-09-15",
+        "title": "Town tells the Selectmen to agree with Stephen M. Allen's heirs on \"the Landing back of Captain's Hill\"",
+        "quote": "Voted, That the Selectmen consult with Mr. Stephen M. Allen's heirs and agree on the Landing back of Captain's Hill.",
+        "by": "Town meeting September 15, 1894, Town Report p. 49. The Selectmen relocated the landing five weeks later (next record)",
+        "source": "ar-1890",
+        "pages": [
+          368
+        ]
+      },
+      {
+        "original": "",
+        "siteMatch": "verified",
+        "date": "1894-10-20",
+        "title": "Selectmen relocate the town landing on the south side of Captain's Hill: a landing road 40 feet wide, from the highway to the shore by Allen's Wharf",
+        "quote": "thence South forty degrees West 361½ feet to a stone set in the ground, thence South twenty-seven and three-quarters degrees West 93 feet to a stone on the shore, and near the easterly abutment of Allen's Wharf. The landing road to be forty-feet wide and on the easterly side of above described line.",
+        "by": "\"Town Landing on South Side of Captain's Hill, as relocated by the Selectmen October 20th, 1894\"; E. H. Chandler, Surveyor, October 25, 1894; recorded by the Town Clerk October 27, 1894. The line starts at a stone on the southerly side of the highway, 198.8 ft from the corner of land formerly of John Wadsworth, on a course S 33 1/4°E. \"Relocated\" means there was an earlier landing here; its first layout has not been found. The layout ends at the shore and does not mention low water. The copy is labelled \"Howland\" by hand",
+        "source": "town-clerk-2026-12-31",
+        "images": [
+          {
+            "file": "typed-layouts-p126-howland-captains-hill.jpg",
+            "label": "Typed copy p. 126"
+          }
+        ]
+      },
+      {
         "date": "1895-03-04",
         "title": "Town accepts \"the road and landing near Allen's Wharf\" as laid out by the Selectmen",
         "quote": "Voted to accept the road and landing near Allen's Wharf, so-called, as laid out by the Selectmen.",
-        "by": "Annual town meeting March 4, 1895, Art. 10, Town Report p. 49. The 1975 report dates this 1896 (the report year) and identifies it as Howland's Lane. Plan: Town of Duxbury Plan Book 1 p. 16. NOTE: NSRWA says the town bought the land in 1894; not reconciled",
+        "by": "Annual town meeting March 4, 1895, Art. 10, Town Report p. 49. The 1975 report dates this 1896 (the report year) and identifies it as Howland's Lane. Plan: Town of Duxbury Plan Book 1 p. 16. The layout accepted is the one of October 20, 1894 (previous record), whose typed copy also notes \"Accepted, March 4, 1895\". The NSRWA says the town bought the land in 1894; no purchase was found, and that date probably refers to the 1894 relocation (assumed)",
         "source": "ar-1890",
         "pages": [
           502

@@ -21,6 +21,7 @@ Only records of **how the town got, defined, or gave up its rights**: layouts, a
 | 02–07, 09 | 1899-01-21 / 03-06 | Report on Town Landings (six landings) and the vote adopting Bradford's surveys, recording them "in Plymouth", and recording Point End as a "Highway to the sea" | 1890–99, n789–791, n876 | pp. 38–41 |
 | 02 | 1898-03-07 | Highway from end of Cove St to top of Abram's Hill accepted | 1890–99, n793 | p. 42 |
 | 12 | 1898-03-07 | Highway near J. K. Burgess house "thence to the shore" accepted | 1890–99, n793 | p. 42 |
+| **15** | **1894-09-15** | **Selectmen to "consult with Mr. Stephen M. Allen's heirs and agree on the Landing back of Captain's Hill"** (new 2026-12-31) | 1890–99, n368 | p. 49 (1894 report) |
 | 15 | **1895-03-04** | "road and landing near Allen's wharf" accepted. **Corrects** the 1975 report's 1896 (that is the report year) | 1890–99, n502 | p. 49 |
 | 09 | 1899/1900 | Town owns part of the Blue River Bridge wharf; Killian offers the rest | 1890–99, n870–871 | pp. 35–36 |
 | 12 | 1899/1900 | Charles C. Clapp gives the land for Water St to the shore | 1890–99, n871 | p. 36 |
